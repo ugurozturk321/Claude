@@ -1,0 +1,79 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Soz,DejaVu Sans,66,&H0000D7FF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,5,2,2,70,70,560,1
+Style: Hafta,DejaVu Sans,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,1,0,0,0,100,100,2,0,3,18,0,8,60,60,230,1
+Style: Ibare,DejaVu Sans,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,0,0,0,0,100,100,0,0,3,10,0,2,60,60,150,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.07,0:00:03.85,Soz,,0,0,0,,{\fad(80,80)}{\k66}Kocam {\k53}gece {\k93}yorganı {\k106}kaldırdı
+Dialogue: 0,0:00:03.60,0:00:06.14,Soz,,0,0,0,,{\fad(80,80)}{\k81}Yüzündeki {\k63}ifadeyi {\k63}gördüm,
+Dialogue: 0,0:00:06.03,0:00:07.65,Soz,,0,0,0,,{\fad(80,80)}{\k123}saklayamadan
+Dialogue: 0,0:00:07.97,0:00:09.88,Soz,,0,0,0,,{\fad(80,80)}{\k21}Ne {\k11}o {\k32}bir {\k32}şey {\k53}dedi,
+Dialogue: 0,0:00:10.01,0:00:11.15,Soz,,0,0,0,,{\fad(80,80)}{\k15}ne {\k15}de {\k29}ben, {\k22}ama
+Dialogue: 0,0:00:10.90,0:00:12.85,Soz,,0,0,0,,{\fad(80,80)}{\k48}ikimiz {\k16}de {\k89}biliyorduk:
+Dialogue: 0,0:00:12.60,0:00:15.48,Soz,,0,0,0,,{\fad(80,80)}{\k28}25 {\k42}yıl {\k56}aynı {\k111}yastıkta
+Dialogue: 0,0:00:15.77,0:00:17.85,Soz,,0,0,0,,{\fad(80,80)}{\k11}O {\k44}hâlâ {\k110}karanlıkta
+Dialogue: 0,0:00:17.60,0:00:19.70,Soz,,0,0,0,,{\fad(80,80)}{\k55}bana {\k111}uzanırdı
+Dialogue: 0,0:00:20.05,0:00:22.02,Soz,,0,0,0,,{\fad(80,80)}{\k26}Ben {\k86}"yorgunum" {\k43}deyip
+Dialogue: 0,0:00:22.15,0:00:24.15,Soz,,0,0,0,,{\fad(80,80)}{\k85}sırtımı {\k73}döndüm
+Dialogue: 0,0:00:23.90,0:00:26.06,Soz,,0,0,0,,{\fad(80,80)}{\k17}O {\k52}naz {\k103}sandı,
+Dialogue: 0,0:00:26.01,0:00:27.86,Soz,,0,0,0,,{\fad(80,80)}{\k27}ben {\k117}saklanıyordum
+Dialogue: 0,0:00:28.63,0:00:30.55,Soz,,0,0,0,,{\fad(80,80)}{\k12}O {\k46}koku {\k92}aklımdan
+Dialogue: 0,0:00:30.30,0:00:32.32,Soz,,0,0,0,,{\fad(80,80)}{\k37}hiç {\k123}çıkmıyordu
+Dialogue: 0,0:00:32.85,0:00:34.85,Soz,,0,0,0,,{\fad(80,80)}{\k66}Öğlen {\k92}olmadan
+Dialogue: 0,0:00:34.60,0:00:37.45,Soz,,0,0,0,,{\fad(80,80)}{\k117}kendimden {\k117}alıyordum
+Dialogue: 0,0:00:37.20,0:00:39.15,Soz,,0,0,0,,{\fad(80,80)}{\k64}Günde {\k38}iki {\k51}duş,
+Dialogue: 0,0:00:38.90,0:00:40.56,Soz,,0,0,0,,{\fad(80,80)}{\k68}yatmadan {\k25}bir {\k34}daha
+Dialogue: 0,0:00:40.85,0:00:42.85,Soz,,0,0,0,,{\fad(80,80)}{\k90}Kurulan, {\k68}kokla,
+Dialogue: 0,0:00:42.60,0:00:45.04,Soz,,0,0,0,,{\fad(80,80)}{\k61}yine {\k106}kontrol {\k30}et
+Dialogue: 0,0:00:44.79,0:00:47.18,Soz,,0,0,0,,{\fad(80,80)}{\k120}Deodorant, {\k72}pudra,
+Dialogue: 0,0:00:47.09,0:00:48.25,Soz,,0,0,0,,{\fad(80,80)}{\k38}pahalı {\k44}losyon,
+Dialogue: 0,0:00:48.00,0:00:49.60,Soz,,0,0,0,,{\fad(80,80)}{\k32}buzlu {\k19}su, {\k70}vantilatör,
+Dialogue: 0,0:00:49.41,0:00:50.45,Soz,,0,0,0,,{\fad(80,80)}{\k40}bitki {\k32}çayı
+Dialogue: 0,0:00:50.20,0:00:51.40,Soz,,0,0,0,,{\fad(80,80)}{\k21}İki {\k21}gün {\k43}geçti,
+Dialogue: 0,0:00:51.41,0:00:52.85,Soz,,0,0,0,,{\fad(80,80)}{\k31}daha {\k38}beter {\k38}geldi
+Dialogue: 0,0:00:52.60,0:00:55.25,Soz,,0,0,0,,{\fad(80,80)}{\k54}Çünkü {\k54}sorun {\k108}içerideydi
+Dialogue: 0,0:00:55.00,0:00:58.05,Soz,,0,0,0,,{\fad(80,80)}{\k59}Asıl {\k59}ölen {\k44}şey {\k89}bizdik
+Dialogue: 0,0:00:57.80,0:00:59.69,Soz,,0,0,0,,{\fad(80,80)}{\k54}Ayrı {\k94}yorgan,
+Dialogue: 0,0:00:59.52,0:01:02.75,Soz,,0,0,0,,{\fad(80,80)}{\k115}sessiz {\k153}kahvaltı
+Dialogue: 0,0:01:02.50,0:01:04.97,Soz,,0,0,0,,{\fad(80,80)}{\k46}Onu {\k154}özlüyorum,
+Dialogue: 0,0:01:05.38,0:01:08.05,Soz,,0,0,0,,{\fad(80,80)}{\k85}kendimi {\k24}de {\k109}özlüyorum
+Dialogue: 0,0:01:08.32,0:01:11.25,Soz,,0,0,0,,{\fad(80,80)}{\k25}Bir {\k33}gece {\k75}telefonda {\k25}bir {\k42}kadın {\k42}dedi:
+Dialogue: 0,0:01:11.00,0:01:13.15,Soz,,0,0,0,,{\fad(80,80)}{\k31}"O {\k62}ter, {\k16}o {\k62}koku
+Dialogue: 0,0:01:12.90,0:01:14.69,Soz,,0,0,0,,{\fad(80,80)}{\k43}sıcak {\k95}basmasından
+Dialogue: 0,0:01:14.44,0:01:16.05,Soz,,0,0,0,,{\fad(80,80)}{\k69}Yıkamakla {\k54}geçmez,
+Dialogue: 0,0:01:15.80,0:01:17.65,Soz,,0,0,0,,{\fad(80,80)}{\k58}içeriden {\k43}destek {\k43}ister"
+Dialogue: 0,0:01:17.40,0:01:19.25,Soz,,0,0,0,,{\fad(80,80)}{\k62}Karayılan {\k27}otu, {\k55}adaçayı,
+Dialogue: 0,0:01:19.06,0:01:21.39,Soz,,0,0,0,,{\fad(80,80)}{\k69}melisa, {\k99}magnezyum, {\k20}B6
+Dialogue: 0,0:01:21.84,0:01:24.77,Soz,,0,0,0,,{\fad(80,80)}{\k45}Tek {\k106}şişede: {\k90}Dengen
+Dialogue: 0,0:01:25.14,0:01:28.09,Soz,,0,0,0,,{\fad(80,80)}{\k61}Sabah {\k36}15, {\k61}akşam {\k24}15 {\k61}damla
+Dialogue: 0,0:01:27.84,0:01:30.45,Soz,,0,0,0,,{\fad(80,80)}{\k79}Hormonsuz, {\k71}şekersiz, {\k63}alkolsüz
+Dialogue: 0,0:01:30.20,0:01:32.15,Soz,,0,0,0,,{\fad(80,80)}{\k33}Bir {\k66}bardak {\k55}suya,
+Dialogue: 0,0:01:31.90,0:01:33.45,Soz,,0,0,0,,{\fad(80,80)}{\k45}kimse {\k72}bilmeden
+Dialogue: 0,0:01:33.20,0:01:35.97,Soz,,0,0,0,,{\fad(80,80)}{\k61}Birinci {\k44}hafta {\k26}pek {\k35}fark {\k61}etmedim
+Dialogue: 0,0:01:35.72,0:01:38.15,Soz,,0,0,0,,{\fad(80,80)}{\k51}İkinci {\k43}hafta {\k26}bir {\k26}gün {\k51}bitti,
+Dialogue: 0,0:01:37.90,0:01:39.75,Soz,,0,0,0,,{\fad(80,80)}{\k59}kendimi {\k85}koklamadan
+Dialogue: 0,0:01:40.14,0:01:42.15,Soz,,0,0,0,,{\fad(80,80)}{\k67}Dördüncü {\k42}hafta {\k50}çarşaf
+Dialogue: 0,0:01:41.90,0:01:44.47,Soz,,0,0,0,,{\fad(80,80)}{\k84}sabaha {\k70}kadar {\k56}kuru
+Dialogue: 0,0:01:44.54,0:01:45.95,Soz,,0,0,0,,{\fad(80,80)}{\k61}Altıncı {\k43}hafta
+Dialogue: 0,0:01:45.70,0:01:47.97,Soz,,0,0,0,,{\fad(80,80)}{\k80}yorganı {\k11}o {\k91}kaldırdı
+Dialogue: 0,0:01:47.72,0:01:49.71,Soz,,0,0,0,,{\fad(80,80)}{\k45}Bu {\k112}sefer
+Dialogue: 0,0:01:50.86,0:01:52.55,Soz,,0,0,0,,{\fad(80,80)}{\k130}saklanmadım
+Dialogue: 0,0:01:52.30,0:01:55.95,Soz,,0,0,0,,{\fad(80,80)}{\k91}Sarıldı, {\k57}"İşte {\k113}buradasın" {\k45}dedi
+Dialogue: 0,0:01:56.46,0:01:58.45,Soz,,0,0,0,,{\fad(80,80)}{\k26}Ve {\k39}ben {\k91}ağladım
+Dialogue: 0,0:01:58.20,0:02:02.83,Soz,,0,0,0,,{\fad(80,80)}{\k41}Bu {\k104}dönem {\k104}benim {\k145}dönemim
+Dialogue: 0,0:02:03.46,0:02:06.15,Soz,,0,0,0,,{\fad(80,80)}{\k79}Dengen'de {\k18}üç {\k44}alana {\k26}bir {\k53}hediye
+Dialogue: 0,0:02:05.90,0:02:09.15,Soz,,0,0,0,,{\fad(80,80)}{\k17}Bu {\k70}dönemden {\k44}geçen {\k52}birini {\k87}tanıyorsan
+Dialogue: 0,0:02:10.38,0:02:12.97,Soz,,0,0,0,,{\fad(80,80)}{\k65}Bunu {\k49}ona {\k97}gönder
+Dialogue: 1,0:01:33.20,0:01:35.70,Hafta,,0,0,0,,{\fad(120,120)}1. HAFTA
+Dialogue: 1,0:01:35.70,0:01:39.70,Hafta,,0,0,0,,{\fad(120,120)}2. HAFTA
+Dialogue: 1,0:01:39.70,0:01:43.70,Hafta,,0,0,0,,{\fad(120,120)}4. HAFTA
+Dialogue: 1,0:01:43.70,0:01:47.70,Hafta,,0,0,0,,{\fad(120,120)}6. HAFTA
+Dialogue: 1,0:02:11.00,0:02:14.28,Ibare,,0,0,0,,{\fad(200,0)}Takviye edici gıdadır, ilaç değildir.
