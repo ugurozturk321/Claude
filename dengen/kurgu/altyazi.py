@@ -60,30 +60,31 @@ L = """0.07|3.6|Kocam gece yorganı kaldırdı
 123.46|125.9|Dengen'de üç alana bir hediye
 125.9|128.9|Bu dönemden geçen birini tanıyorsan
 130.38|132.72|Bunu ona gönder"""
-def t(s):
-    h=int(s//3600); m=int(s%3600//60); return f"{h}:{m:02d}:{s%60:05.2f}"
-head="""[Script Info]
-ScriptType: v4.00+
-PlayResX: 1080
-PlayResY: 1920
-WrapStyle: 0
-
-[V4+ Styles]
-Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Soz,DejaVu Sans,66,&H0000D7FF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,5,2,2,70,70,560,1
-Style: Hafta,DejaVu Sans,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,1,0,0,0,100,100,2,0,3,18,0,8,60,60,230,1
-Style: Ibare,DejaVu Sans,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,0,0,0,0,100,100,0,0,3,10,0,2,60,60,150,1
-
-[Events]
-Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-"""
-ev=[]
-for line in L.splitlines():
-    a,b,txt=line.split("|"); a=float(a); b=float(b)
-    w=txt.split(); tot=sum(len(x) for x in w); d=(b-a)*100*0.9
-    k="".join(f"{{\\k{max(1,round(d*len(x)/tot))}}}{x} " for x in w).strip()
-    ev.append(f"Dialogue: 0,{t(a)},{t(b+0.25)},Soz,,0,0,0,,{{\\fad(80,80)}}{k}")
-for a,b,h in [(93.2,95.7,"1. HAFTA"),(95.7,99.7,"2. HAFTA"),(99.7,103.7,"4. HAFTA"),(103.7,107.7,"6. HAFTA")]:
-    ev.append(f"Dialogue: 1,{t(a)},{t(b)},Hafta,,0,0,0,,{{\\fad(120,120)}}{h}")
-ev.append(f"Dialogue: 1,{t(131.0)},{t(134.28)},Ibare,,0,0,0,,{{\\fad(200,0)}}Takviye edici gıdadır, ilaç değildir.")
-open("altyazi.ass","w").write(head+"\n".join(ev)+"\n")
+if __name__=="__main__":
+    def t(s):
+        h=int(s//3600); m=int(s%3600//60); return f"{h}:{m:02d}:{s%60:05.2f}"
+    head="""[Script Info]
+    ScriptType: v4.00+
+    PlayResX: 1080
+    PlayResY: 1920
+    WrapStyle: 0
+    
+    [V4+ Styles]
+    Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+    Style: Soz,DejaVu Sans,66,&H0000D7FF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,5,2,2,70,70,560,1
+    Style: Hafta,DejaVu Sans,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,1,0,0,0,100,100,2,0,3,18,0,8,60,60,230,1
+    Style: Ibare,DejaVu Sans,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,0,0,0,0,100,100,0,0,3,10,0,2,60,60,150,1
+    
+    [Events]
+    Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+    """
+    ev=[]
+    for line in L.splitlines():
+        a,b,txt=line.split("|"); a=float(a); b=float(b)
+        w=txt.split(); tot=sum(len(x) for x in w); d=(b-a)*100*0.9
+        k="".join(f"{{\\k{max(1,round(d*len(x)/tot))}}}{x} " for x in w).strip()
+        ev.append(f"Dialogue: 0,{t(a)},{t(b+0.25)},Soz,,0,0,0,,{{\\fad(80,80)}}{k}")
+    for a,b,h in [(93.2,95.7,"1. HAFTA"),(95.7,99.7,"2. HAFTA"),(99.7,103.7,"4. HAFTA"),(103.7,107.7,"6. HAFTA")]:
+        ev.append(f"Dialogue: 1,{t(a)},{t(b)},Hafta,,0,0,0,,{{\\fad(120,120)}}{h}")
+    ev.append(f"Dialogue: 1,{t(131.0)},{t(134.28)},Ibare,,0,0,0,,{{\\fad(200,0)}}Takviye edici gıdadır, ilaç değildir.")
+    open("altyazi.ass","w").write(head+"\n".join(ev)+"\n")
