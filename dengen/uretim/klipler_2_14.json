@@ -295,11 +295,11 @@
     "multi_prompt": [
      {
       "duration": 3,
-      "prompt": "Disney/Pixar feature-film 3D animation exactly like the reference images: attractive natural proportions, matte smooth skin with soft subsurface glow, fine hair strands, warm cinematic light, creamy shallow depth of field; hand-keyframed acting with anticipation, follow-through and secondary motion in hair and fabric; brisk real-time pace, never slow motion; windows show only ordinary apartment buildings. Bedroom: two separate duvets on the bed, KEMAL (his sheet) under one, NESRIN (her sheet) under the other, facing away. NESRIN is in her tired BEFORE state exactly as her sheet: messy low bun, dull greyer hair, puffy face, under-eye circles, sweaty sheen, bloated belly straining her clothes, slouched posture."
+      "prompt": "Disney/Pixar feature-film 3D animation exactly like the reference images: attractive natural proportions, matte smooth skin with soft subsurface glow, fine hair strands, warm cinematic light, creamy shallow depth of field; hand-keyframed acting with anticipation, follow-through and secondary motion in hair and fabric; brisk real-time pace, never slow motion; windows show only ordinary apartment buildings. Kitchen breakfast table: KEMAL (his sheet) in navy sweater scrolls his phone, NESRIN (her sheet) in cardigan stirs her tea silently; tea glasses clink; no eye contact. NESRIN is in her tired BEFORE state exactly as her sheet: messy low bun, dull greyer hair, puffy face, under-eye circles, sweaty sheen, bloated belly straining her clothes, slouched posture."
      },
      {
       "duration": 3,
-      "prompt": "Same style. Kitchen breakfast table: KEMAL (his sheet) in navy sweater scrolls his phone, NESRIN (her sheet) in cardigan stirs her tea silently; tea glasses clink; no eye contact."
+      "prompt": "Same style. Close-up: NESRIN looks across the table at KEMAL with quiet longing as he stands, kisses the air near her head absent-mindedly and leaves for work; the door closes."
      },
      {
       "duration": 3,
@@ -377,11 +377,11 @@
      },
      {
       "duration": 3,
-      "prompt": "Same style. Evening, same kitchen with lamp light: NESRIN (her sheet) drips again into a glass, then hides the bottle in the cupboard with a small secret smile."
+      "prompt": "Same style. Evening, same kitchen with lamp light: close-up of the DENGEN bottle label (exactly as the product sheet: hormonsuz, sugar-free, alcohol-free product), NESRIN drips golden drops into a glass of water again."
      },
      {
       "duration": 3,
-      "prompt": "Same style. NESRIN (her sheet) drinks the glass of water, closing her eyes, calm. No text, no captions, no music. Characters keep the exact faces, hair and clothes of their sheets."
+      "prompt": "Same style. NESRIN quickly hides the DENGEN bottle in the cupboard with a small secret smile, then drinks the glass of water, eyes closed, calm. No text, no captions, no music. Characters keep the exact faces, hair and clothes of their sheets."
      }
     ]
    }
