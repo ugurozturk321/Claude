@@ -4,7 +4,7 @@ Bu repo, Claude Code için hazırlanmış bir **skill paketi**. AI video üretim
 
 Bu repoyu Claude Code ile açtığında tüm skill'ler otomatik yüklenir. Skill'i adıyla çağırabilirsin (ör. `/higgsfield-generate`, `/ads-meta`, `/frontend-design`) ya da sadece ne istediğini yazman yeterli; Claude uygun skill'i kendisi seçer.
 
-**Toplam:** 139 skill + 25 alt ajan
+**Toplam:** 183 skill + 25 alt ajan
 
 ---
 
@@ -27,6 +27,14 @@ Bu repoyu Claude Code ile açtığında tüm skill'ler otomatik yüklenir. Skill
 | `nano-banana-pro` | hoodini | Google Nano Banana Pro görsel üretimi |
 | `image-master` | hoodini | Her araç için fotogerçekçi, hatasız görsel promptları |
 | `video`, `image` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | Pazarlama videosu ve görsel stratejisi |
+
+### Higgsfield Seedance 2.0 prompt & UGC paketleri
+
+| Skill | Kaynak | Ne işe yarar |
+|---|---|---|
+| `seedance-ecommerce-ad`, `seedance-product-360`, `seedance-fashion-lookbook`, `seedance-food-beverage`, `seedance-social-hook`, `seedance-brand-story`, `seedance-cinematic` ve 8 tür daha | [AKCodez/higgsfield-claude-skills](https://github.com/AKCodez/higgsfield-claude-skills) | Türe özel, yapıştırmaya hazır Seedance 2.0 video promptları |
+| `ugc-video-auto`, `seedance-auto-generate`, `higgsfield-image-auto`, `ugc-hot-girl` | AKCodez | Uçtan uca UGC reklam: karakter görseli → video (Playwright tarayıcı otomasyonu ister) |
+| `seedance-viral-hook`, `seedance-before-after`, `seedance-testimonial-story`, `seedance-luxury-aesthetic`, `seedance-ai-avatar`, `seedance-faceless-channel` ve 4 tür daha | [rediumvex/ai-video-generator-claude](https://github.com/rediumvex/ai-video-generator-claude) | Viral hook, önce/sonra, müşteri yorumu, lüks marka videoları için promptlar |
 
 ## 2. Meta (Facebook/Instagram) & Diğer Reklamlar
 
@@ -67,6 +75,19 @@ Bu repoyu Claude Code ile açtığında tüm skill'ler otomatik yüklenir. Skill
 | `claude-api` | Claude API ile otomasyon ve uygulama yazma |
 | `pdf`, `docx`, `xlsx`, `pptx` | PDF, Word, Excel, PowerPoint dosyaları üretme/düzenleme |
 
+### Superpowers ([obra/superpowers](https://github.com/obra/superpowers), en çok yıldızlı skill reposu)
+
+| Skill | Ne işe yarar |
+|---|---|
+| `brainstorming` | Her yeni iş (kampanya, ürün, site) öncesi fikri netleştirme |
+| `writing-plans`, `executing-plans` | Büyük işleri adım adım plana dökme ve uygulama |
+| `dispatching-parallel-agents`, `subagent-driven-development` | Birbirinden bağımsız işleri paralel ajanlarla yürütme |
+| `verification-before-completion`, `systematic-debugging`, `test-driven-development` | "Bitti" demeden doğrulama, hata ayıklama, test |
+| `writing-skills` | Kendi skill'ini yazma |
+| `using-superpowers` ve diğerleri | Skill kullanım disiplini, git iş akışı, kod incelemesi |
+
+Not: Superpowers'ın oturum başlangıç kancası (hook) kurulmadı, sadece skill'ler kuruldu.
+
 ---
 
 ## Gereksinimler / Notlar
@@ -75,7 +96,9 @@ Bu repoyu Claude Code ile açtığında tüm skill'ler otomatik yüklenir. Skill
 - **claude-ads** Python betikleri içerir; gerekirse `pip install -r .claude/skills/ads/requirements.txt`.
 - **Meta Ads** canlı hesap üzerinde işlem yapan skill'ler gerçek bütçe harcatabilir; yazma işlemlerinden önce onay ver.
 - **Remotion** bireyler ve 3 kişiye kadar şirketler için ücretsizdir; daha büyük şirketler lisans almalıdır (`/remotion-license`).
-- Tüm kaynak repolar MIT veya Apache-2.0 lisanslıdır; her skill klasöründe varsa orijinal LICENSE dosyası korunmuştur.
+- AKCodez/higgsfield-claude-skills reposunda lisans dosyası yoktur; bu skill'ler kişisel kullanım içindir, bu repoyu herkese açık yapma.
+- `seedance-auto-generate`, `higgsfield-image-auto`, `ugc-video-auto` Playwright tarayıcı otomasyonu (Playwright MCP) ve tarayıcıda açık bir Higgsfield oturumu ister.
+- Diğer tüm kaynak repolar MIT veya Apache-2.0 lisanslıdır; her skill klasöründe varsa orijinal LICENSE dosyası korunmuştur.
 
 ## Global kurulum (tüm projelerde kullanmak için)
 
@@ -99,6 +122,9 @@ cp -r Claude/.claude/agents/* ~/.claude/agents/
 | remotion-dev/skills | 8.4k | geçen hafta |
 | higgsfield-ai/skills | 2.1k | Kasım 2026 |
 | hoodini/ai-agents-skills | 304 | dün |
+| obra/superpowers | 330k | Kasım 2026 |
+| AKCodez/higgsfield-claude-skills | 512 | Nisan 2026 |
+| rediumvex/ai-video-generator-claude | 504 | Ağustos 2026 |
 
 ## Kaynaklar
 
@@ -109,3 +135,6 @@ cp -r Claude/.claude/agents/* ~/.claude/agents/
 - [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads)
 - [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
 - [hoodini/ai-agents-skills](https://github.com/hoodini/ai-agents-skills)
+- [obra/superpowers](https://github.com/obra/superpowers)
+- [AKCodez/higgsfield-claude-skills](https://github.com/AKCodez/higgsfield-claude-skills)
+- [rediumvex/ai-video-generator-claude](https://github.com/rediumvex/ai-video-generator-claude)
