@@ -1,0 +1,99 @@
+# E-Ticaret & Viral Marka Skill Kütüphanesi
+
+Bu repo, Claude Code için hazırlanmış bir **skill paketi**. AI video üretimi, Higgsfield, Meta reklamları, web sitesi tasarımı ve genel Claude verimliliği için en çok tercih edilen açık kaynak repolardan seçilen skill'ler `.claude/skills/` altına, alt ajanlar (subagent) `.claude/agents/` altına kuruldu.
+
+Bu repoyu Claude Code ile açtığında tüm skill'ler otomatik yüklenir. Skill'i adıyla çağırabilirsin (ör. `/higgsfield-generate`, `/ads-meta`, `/frontend-design`) ya da sadece ne istediğini yazman yeterli; Claude uygun skill'i kendisi seçer.
+
+**Toplam:** 139 skill + 25 alt ajan
+
+---
+
+## 1. AI Video & Görsel Üretimi
+
+| Skill | Kaynak | Ne işe yarar |
+|---|---|---|
+| `higgsfield-generate` | [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills) (resmi) | 30+ modelle görsel/video üretimi, Marketing Studio (avatar + ürün + hook ile reklam), Virality Predictor |
+| `higgsfield-product-photoshoot` | resmi | Marka kalitesinde ürün fotoğrafları |
+| `higgsfield-marketplace-cards` | resmi | Pazaryeri (Trendyol/Amazon vb.) ana görsel, ikincil görsel ve A+ kartları |
+| `higgsfield-brandkit` | resmi | Logo sistemi, görsel kimlik, PPTX/PDF marka kitabı |
+| `higgsfield-soul-id` | resmi | Yüzü tutarlı karakter (Soul ID) eğitimi, AI influencer için |
+| `higgsfield-faceless-video` | resmi | Seslendirmeli "yüzsüz" videolar |
+| `higgsfield-video-explainer` | resmi | Açıklayıcı videolar |
+| `higgsfield-youtube-thumbnail` | resmi | YouTube thumbnail'ları ve dikey video kapakları |
+| `higgsfield-websites` | resmi | Higgsfield üzerinden full-stack site kurup yayınlama |
+| `remotion-*` (14 skill) | [remotion-dev/skills](https://github.com/remotion-dev/skills) (resmi) | React ile kodla video üretme, altyazı, render, şablon |
+| `video-edit` | [hoodini/ai-agents-skills](https://github.com/hoodini/ai-agents-skills) | Ham videoyu transkript + altyazılı, efektli kısa videoya çevirme |
+| `fal-ai` | hoodini | fal.ai ile görsel/video/ses üretimi (Flux, Kling vb.) |
+| `nano-banana-pro` | hoodini | Google Nano Banana Pro görsel üretimi |
+| `image-master` | hoodini | Her araç için fotogerçekçi, hatasız görsel promptları |
+| `video`, `image` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | Pazarlama videosu ve görsel stratejisi |
+
+## 2. Meta (Facebook/Instagram) & Diğer Reklamlar
+
+| Skill | Kaynak | Ne işe yarar |
+|---|---|---|
+| `ads` + `ads-*` (34 skill) | [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) | Reklam hesabı denetimi, kampanya planlama, oluşturma, bütçe, A/B test, raporlama |
+| `ads-meta` | claude-ads | Meta pixel, Conversions API, atıflama, kreatif yorgunluğu, bütçe denetimi |
+| `ads-tiktok`, `ads-google`, `ads-youtube`, `ads-pinterest`, `ads-snapchat`… | claude-ads | Platforma özel denetim ve optimizasyon |
+| `ads-creative`, `ads-generate`, `ads-photoshoot` | claude-ads | Reklam kreatifi ve ürün çekimi |
+| `meta-ads` | hoodini | Uçtan uca Meta: pixel kurulumu, Sales kampanyası, huni analizi, remarketing, günlük takip |
+| `ad-creative`, `ads`, `conversion-tracking`, `attribution`, `ab-testing` | marketingskills | Reklam metni varyasyonları, hook yazımı, UGC formatları, takip kurulumu |
+| `.claude/agents/audit-*` (25 ajan) | claude-ads | Paralel çalışan denetim ajanları (Meta, TikTok, Google, kreatif, takip, uyumluluk…) |
+
+## 3. Web Sitesi Tasarımı & Landing Page
+
+| Skill | Kaynak | Ne işe yarar |
+|---|---|---|
+| `frontend-design` | [anthropics/skills](https://github.com/anthropics/skills) (resmi) | Sıradan "AI görünümlü" olmayan, özgün arayüz tasarımı |
+| `web-artifacts-builder` | Anthropic | React + Tailwind + shadcn ile çok bileşenli sayfalar |
+| `webapp-testing` | Anthropic | Playwright ile siteyi test etme, ekran görüntüsü alma |
+| `theme-factory`, `canvas-design`, `brand-guidelines` | Anthropic | Tema, poster/görsel tasarım, marka rehberi uygulama |
+| `ui-ux-pro-max` | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | En popüler UI/UX skill'i: stil, renk paleti, font eşleşmesi veritabanı |
+| `design`, `design-system`, `ui-styling`, `brand`, `banner-design`, `slides` | ui-ux-pro-max | Tasarım sistemi, banner, marka, sunum |
+| `parallax-landing-page`, `cinematic-scrub-landing`, `video-to-landing-page` | hoodini | Scroll animasyonlu, sinematik ürün landing page'leri |
+| `mobile-responsiveness`, `web-accessibility` | hoodini | Mobil uyum ve erişilebilirlik |
+| `cro`, `copywriting`, `signup`, `popups`, `pricing`, `offers`, `site-architecture`, `schema`, `seo-audit`, `ai-seo` | marketingskills | Dönüşüm optimizasyonu, satış metni, SEO |
+
+## 4. Viral Marka & Büyüme Pazarlaması
+
+`marketingskills` reposundan 53 skill: `social`, `influencer-marketing`, `content-strategy`, `launch`, `marketing-ideas`, `marketing-psychology`, `marketing-loops`, `referrals`, `emails`, `sms`, `lead-magnets`, `product-marketing`, `competitors`, `customer-research`, `churn-prevention` ve diğerleri.
+
+## 5. Claude Verimliliği (Anthropic resmi)
+
+| Skill | Ne işe yarar |
+|---|---|
+| `skill-creator` | Kendi markan için yeni skill oluşturma ve test etme |
+| `mcp-builder` | Kendi MCP sunucunu yazma (ör. mağaza paneline bağlantı) |
+| `claude-api` | Claude API ile otomasyon ve uygulama yazma |
+| `pdf`, `docx`, `xlsx`, `pptx` | PDF, Word, Excel, PowerPoint dosyaları üretme/düzenleme |
+
+---
+
+## Gereksinimler / Notlar
+
+- **Higgsfield skill'leri** Higgsfield CLI kullanır: `curl -fsSL https://raw.githubusercontent.com/higgsfield-ai/cli/main/install.sh | sh` ve ardından `higgsfield auth login`. (Claude hesabında Higgsfield bağlayıcısı zaten bağlıysa MCP üzerinden de çalışabilirsin.)
+- **claude-ads** Python betikleri içerir; gerekirse `pip install -r .claude/skills/ads/requirements.txt`.
+- **Meta Ads** canlı hesap üzerinde işlem yapan skill'ler gerçek bütçe harcatabilir; yazma işlemlerinden önce onay ver.
+- **Remotion** bireyler ve 3 kişiye kadar şirketler için ücretsizdir; daha büyük şirketler lisans almalıdır (`/remotion-license`).
+- Tüm kaynak repolar MIT veya Apache-2.0 lisanslıdır; her skill klasöründe varsa orijinal LICENSE dosyası korunmuştur.
+
+## Global kurulum (tüm projelerde kullanmak için)
+
+Skill'lerin her projede açık olmasını istersen kendi bilgisayarında:
+
+```bash
+git clone https://github.com/ugurozturk321/Claude.git
+mkdir -p ~/.claude/skills ~/.claude/agents
+cp -r Claude/.claude/skills/* ~/.claude/skills/
+cp -r Claude/.claude/agents/* ~/.claude/agents/
+```
+
+## Kaynaklar
+
+- [anthropics/skills](https://github.com/anthropics/skills)
+- [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills)
+- [remotion-dev/skills](https://github.com/remotion-dev/skills)
+- [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)
+- [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads)
+- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+- [hoodini/ai-agents-skills](https://github.com/hoodini/ai-agents-skills)
