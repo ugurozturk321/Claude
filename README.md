@@ -88,6 +88,18 @@ cp -r Claude/.claude/skills/* ~/.claude/skills/
 cp -r Claude/.claude/agents/* ~/.claude/agents/
 ```
 
+## Kaynak repoların GitHub yıldızları (30 Kasım 2026, shields.io)
+
+| Repo | ⭐ Yıldız | Son commit |
+|---|---|---|
+| anthropics/skills | 202k | Kasım 2026 |
+| nextlevelbuilder/ui-ux-pro-max-skill | 156k | bugün |
+| coreyhaines31/marketingskills | 63k | geçen hafta |
+| AgriciDaniel/claude-ads | 11k | Ekim 2026 |
+| remotion-dev/skills | 8.4k | geçen hafta |
+| higgsfield-ai/skills | 2.1k | Kasım 2026 |
+| hoodini/ai-agents-skills | 304 | dün |
+
 ## Kaynaklar
 
 - [anthropics/skills](https://github.com/anthropics/skills)
