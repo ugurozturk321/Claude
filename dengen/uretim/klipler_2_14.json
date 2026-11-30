@@ -14,7 +14,7 @@
       "role": "image_references"
      },
      {
-      "value": "1e49df13-20f5-4b48-b30e-a735af647c7a",
+      "value": "be55c532-2fdf-46ec-b856-78bd1efe9be1",
       "role": "image_references"
      },
      {
@@ -26,7 +26,7 @@
     "multi_prompt": [
      {
       "duration": 2,
-      "prompt": "Disney/Pixar feature-film 3D animation exactly like the reference images: attractive natural proportions, matte smooth skin with soft subsurface glow, fine hair strands, warm cinematic light, creamy shallow depth of field; hand-keyframed acting with anticipation, follow-through and secondary motion in hair and fabric; brisk real-time pace, never slow motion; windows show only ordinary apartment buildings. Bedroom at night. NESRIN (her sheet) in burgundy nightgown and KEMAL (his sheet) in striped pajamas lie back to back, both awake, eyes open in the dark, a cold gap between them on the mattress."
+      "prompt": "Disney/Pixar feature-film 3D animation exactly like the reference images: attractive natural proportions, matte smooth skin with soft subsurface glow, fine hair strands, warm cinematic light, creamy shallow depth of field; hand-keyframed acting with anticipation, follow-through and secondary motion in hair and fabric; brisk real-time pace, never slow motion; windows show only ordinary apartment buildings. Bedroom at night. NESRIN (her sheet) in burgundy nightgown and KEMAL (his sheet) in striped pajamas lie back to back, both awake, eyes open in the dark, a cold gap between them on the mattress. NESRIN is in her tired BEFORE state exactly as her sheet: messy low bun, dull greyer hair, puffy face, under-eye circles, sweaty sheen, bloated belly straining her clothes, slouched posture."
      },
      {
       "duration": 2,
@@ -53,7 +53,7 @@
       "role": "image_references"
      },
      {
-      "value": "1e49df13-20f5-4b48-b30e-a735af647c7a",
+      "value": "be55c532-2fdf-46ec-b856-78bd1efe9be1",
       "role": "image_references"
      },
      {
@@ -65,7 +65,7 @@
     "multi_prompt": [
      {
       "duration": 5,
-      "prompt": "Disney/Pixar feature-film 3D animation exactly like the reference images: attractive natural proportions, matte smooth skin with soft subsurface glow, fine hair strands, warm cinematic light, creamy shallow depth of field; hand-keyframed acting with anticipation, follow-through and secondary motion in hair and fabric; brisk real-time pace, never slow motion; windows show only ordinary apartment buildings. Dark bedroom, moonlight. KEMAL (his sheet) in pajamas, half asleep, reaches his hand across the duvet toward NESRIN (her sheet)'s shoulder; his fingers almost touch her; she is awake, eyes open, tense. No text, no captions, no music. Characters keep the exact faces, hair and clothes of their sheets."
+      "prompt": "Disney/Pixar feature-film 3D animation exactly like the reference images: attractive natural proportions, matte smooth skin with soft subsurface glow, fine hair strands, warm cinematic light, creamy shallow depth of field; hand-keyframed acting with anticipation, follow-through and secondary motion in hair and fabric; brisk real-time pace, never slow motion; windows show only ordinary apartment buildings. Dark bedroom, moonlight. KEMAL (his sheet) in pajamas, half asleep, reaches his hand across the duvet toward NESRIN (her sheet)'s shoulder; his fingers almost touch her; she is awake, eyes open, tense. No text, no captions, no music. Characters keep the exact faces, hair and clothes of their sheets. NESRIN is in her tired BEFORE state exactly as her sheet: messy low bun, dull greyer hair, puffy face, under-eye circles, sweaty sheen, bloated belly straining her clothes, slouched posture."
      }
     ]
    }
@@ -84,7 +84,7 @@
       "role": "image_references"
      },
      {
-      "value": "1e49df13-20f5-4b48-b30e-a735af647c7a",
+      "value": "be55c532-2fdf-46ec-b856-78bd1efe9be1",
       "role": "image_references"
      },
      {
@@ -96,7 +96,7 @@
     "multi_prompt": [
      {
       "duration": 3,
-      "prompt": "Disney/Pixar feature-film 3D animation exactly like the reference images: attractive natural proportions, matte smooth skin with soft subsurface glow, fine hair strands, warm cinematic light, creamy shallow depth of field; hand-keyframed acting with anticipation, follow-through and secondary motion in hair and fabric; brisk real-time pace, never slow motion; windows show only ordinary apartment buildings. NESRIN (her sheet) gently pushes KEMAL (his sheet)'s hand away and murmurs, then turns her back to him, pulling the duvet tight."
+      "prompt": "Disney/Pixar feature-film 3D animation exactly like the reference images: attractive natural proportions, matte smooth skin with soft subsurface glow, fine hair strands, warm cinematic light, creamy shallow depth of field; hand-keyframed acting with anticipation, follow-through and secondary motion in hair and fabric; brisk real-time pace, never slow motion; windows show only ordinary apartment buildings. NESRIN (her sheet) gently pushes KEMAL (his sheet)'s hand away and murmurs, then turns her back to him, pulling the duvet tight. NESRIN is in her tired BEFORE state exactly as her sheet: messy low bun, dull greyer hair, puffy face, under-eye circles, sweaty sheen, bloated belly straining her clothes, slouched posture."
      },
      {
       "duration": 2,
@@ -127,7 +127,7 @@
       "role": "image_references"
      },
      {
-      "value": "1e49df13-20f5-4b48-b30e-a735af647c7a",
+      "value": "be55c532-2fdf-46ec-b856-78bd1efe9be1",
       "role": "image_references"
      }
     ],
@@ -135,7 +135,7 @@
     "multi_prompt": [
      {
       "duration": 3,
-      "prompt": "Disney/Pixar feature-film 3D animation exactly like the reference images: attractive natural proportions, matte smooth skin with soft subsurface glow, fine hair strands, warm cinematic light, creamy shallow depth of field; hand-keyframed acting with anticipation, follow-through and secondary motion in hair and fabric; brisk real-time pace, never slow motion; windows show only ordinary apartment buildings. Daytime kitchen. NESRIN (her sheet) in mustard cardigan stops while pouring tea and discreetly sniffs her collar; a faint green wisp rises from it; she freezes."
+      "prompt": "Disney/Pixar feature-film 3D animation exactly like the reference images: attractive natural proportions, matte smooth skin with soft subsurface glow, fine hair strands, warm cinematic light, creamy shallow depth of field; hand-keyframed acting with anticipation, follow-through and secondary motion in hair and fabric; brisk real-time pace, never slow motion; windows show only ordinary apartment buildings. Daytime kitchen. NESRIN (her sheet) in mustard cardigan stops while pouring tea and discreetly sniffs her collar; a faint green wisp rises from it; she freezes. NESRIN is in her tired BEFORE state exactly as her sheet: messy low bun, dull greyer hair, puffy face, under-eye circles, sweaty sheen, bloated belly straining her clothes, slouched posture. She also tugs at her cardigan, which won't close over her bloated belly, and sighs."
      },
      {
       "duration": 3,
@@ -162,7 +162,7 @@
       "role": "image_references"
      },
      {
-      "value": "1e49df13-20f5-4b48-b30e-a735af647c7a",
+      "value": "be55c532-2fdf-46ec-b856-78bd1efe9be1",
       "role": "image_references"
      }
     ],
@@ -170,7 +170,7 @@
     "multi_prompt": [
      {
       "duration": 2,
-      "prompt": "Disney/Pixar feature-film 3D animation exactly like the reference images: attractive natural proportions, matte smooth skin with soft subsurface glow, fine hair strands, warm cinematic light, creamy shallow depth of field; hand-keyframed acting with anticipation, follow-through and secondary motion in hair and fabric; brisk real-time pace, never slow motion; windows show only ordinary apartment buildings. Bathroom. NESRIN (her sheet) steps into the glass shower, water bursting from the head, steam rising."
+      "prompt": "Disney/Pixar feature-film 3D animation exactly like the reference images: attractive natural proportions, matte smooth skin with soft subsurface glow, fine hair strands, warm cinematic light, creamy shallow depth of field; hand-keyframed acting with anticipation, follow-through and secondary motion in hair and fabric; brisk real-time pace, never slow motion; windows show only ordinary apartment buildings. Bathroom. NESRIN (her sheet) steps into the glass shower, water bursting from the head, steam rising. NESRIN is in her tired BEFORE state exactly as her sheet: messy low bun, dull greyer hair, puffy face, under-eye circles, sweaty sheen, bloated belly straining her clothes, slouched posture."
      },
      {
       "duration": 2,
@@ -205,7 +205,7 @@
       "role": "image_references"
      },
      {
-      "value": "1e49df13-20f5-4b48-b30e-a735af647c7a",
+      "value": "be55c532-2fdf-46ec-b856-78bd1efe9be1",
       "role": "image_references"
      }
     ],
@@ -213,11 +213,11 @@
     "multi_prompt": [
      {
       "duration": 3,
-      "prompt": "Disney/Pixar feature-film 3D animation exactly like the reference images: attractive natural proportions, matte smooth skin with soft subsurface glow, fine hair strands, warm cinematic light, creamy shallow depth of field; hand-keyframed acting with anticipation, follow-through and secondary motion in hair and fabric; brisk real-time pace, never slow motion; windows show only ordinary apartment buildings. Small cosmetics shop. NESRIN (her sheet) grabs plain unlabeled deodorants, powders and lotions off the shelf into her arms and taps her card on the terminal."
+      "prompt": "Disney/Pixar feature-film 3D animation exactly like the reference images: attractive natural proportions, matte smooth skin with soft subsurface glow, fine hair strands, warm cinematic light, creamy shallow depth of field; hand-keyframed acting with anticipation, follow-through and secondary motion in hair and fabric; brisk real-time pace, never slow motion; windows show only ordinary apartment buildings. Small cosmetics shop. NESRIN (her sheet) grabs plain unlabeled deodorants, powders and lotions off the shelf into her arms and taps her card on the terminal. NESRIN is in her tired BEFORE state exactly as her sheet: messy low bun, dull greyer hair, puffy face, under-eye circles, sweaty sheen, bloated belly straining her clothes, slouched posture."
      },
      {
       "duration": 3,
-      "prompt": "Same style. Living room: NESRIN (her sheet) sprays deodorant, sits in front of a standing fan with a glass of ice water and sips herbal tea, hopeful."
+      "prompt": "Same style. Living room: NESRIN (her sheet) sprays deodorant, sits in front of a standing fan with a glass of ice water and sips herbal tea, hopeful. She unbuttons her trousers on the sofa, belly bloated and uncomfortable."
      },
      {
       "duration": 3,
@@ -244,7 +244,7 @@
       "role": "image_references"
      },
      {
-      "value": "1e49df13-20f5-4b48-b30e-a735af647c7a",
+      "value": "be55c532-2fdf-46ec-b856-78bd1efe9be1",
       "role": "image_references"
      },
      {
@@ -256,7 +256,7 @@
     "multi_prompt": [
      {
       "duration": 3,
-      "prompt": "Disney/Pixar feature-film 3D animation exactly like the reference images: attractive natural proportions, matte smooth skin with soft subsurface glow, fine hair strands, warm cinematic light, creamy shallow depth of field; hand-keyframed acting with anticipation, follow-through and secondary motion in hair and fabric; brisk real-time pace, never slow motion; windows show only ordinary apartment buildings. NESRIN (her sheet) stares at herself in the bathroom mirror, hands on the sink, exhausted and lonely."
+      "prompt": "Disney/Pixar feature-film 3D animation exactly like the reference images: attractive natural proportions, matte smooth skin with soft subsurface glow, fine hair strands, warm cinematic light, creamy shallow depth of field; hand-keyframed acting with anticipation, follow-through and secondary motion in hair and fabric; brisk real-time pace, never slow motion; windows show only ordinary apartment buildings. NESRIN (her sheet) stares at herself in the bathroom mirror, hands on the sink, exhausted and lonely. NESRIN is in her tired BEFORE state exactly as her sheet: messy low bun, dull greyer hair, puffy face, under-eye circles, sweaty sheen, bloated belly straining her clothes, slouched posture."
      },
      {
       "duration": 3,
@@ -283,7 +283,7 @@
       "role": "image_references"
      },
      {
-      "value": "1e49df13-20f5-4b48-b30e-a735af647c7a",
+      "value": "be55c532-2fdf-46ec-b856-78bd1efe9be1",
       "role": "image_references"
      },
      {
@@ -295,7 +295,7 @@
     "multi_prompt": [
      {
       "duration": 3,
-      "prompt": "Disney/Pixar feature-film 3D animation exactly like the reference images: attractive natural proportions, matte smooth skin with soft subsurface glow, fine hair strands, warm cinematic light, creamy shallow depth of field; hand-keyframed acting with anticipation, follow-through and secondary motion in hair and fabric; brisk real-time pace, never slow motion; windows show only ordinary apartment buildings. Bedroom: two separate duvets on the bed, KEMAL (his sheet) under one, NESRIN (her sheet) under the other, facing away."
+      "prompt": "Disney/Pixar feature-film 3D animation exactly like the reference images: attractive natural proportions, matte smooth skin with soft subsurface glow, fine hair strands, warm cinematic light, creamy shallow depth of field; hand-keyframed acting with anticipation, follow-through and secondary motion in hair and fabric; brisk real-time pace, never slow motion; windows show only ordinary apartment buildings. Bedroom: two separate duvets on the bed, KEMAL (his sheet) under one, NESRIN (her sheet) under the other, facing away. NESRIN is in her tired BEFORE state exactly as her sheet: messy low bun, dull greyer hair, puffy face, under-eye circles, sweaty sheen, bloated belly straining her clothes, slouched posture."
      },
      {
       "duration": 3,
@@ -322,7 +322,7 @@
       "role": "image_references"
      },
      {
-      "value": "1e49df13-20f5-4b48-b30e-a735af647c7a",
+      "value": "be55c532-2fdf-46ec-b856-78bd1efe9be1",
       "role": "image_references"
      }
     ],
@@ -330,7 +330,7 @@
     "multi_prompt": [
      {
       "duration": 4,
-      "prompt": "Disney/Pixar feature-film 3D animation exactly like the reference images: attractive natural proportions, matte smooth skin with soft subsurface glow, fine hair strands, warm cinematic light, creamy shallow depth of field; hand-keyframed acting with anticipation, follow-through and secondary motion in hair and fabric; brisk real-time pace, never slow motion; windows show only ordinary apartment buildings. Night, living room sofa: NESRIN (her sheet) scrolls her phone in the dark, phone light on her face; she stops, eyes widen, she leans in to watch a video."
+      "prompt": "Disney/Pixar feature-film 3D animation exactly like the reference images: attractive natural proportions, matte smooth skin with soft subsurface glow, fine hair strands, warm cinematic light, creamy shallow depth of field; hand-keyframed acting with anticipation, follow-through and secondary motion in hair and fabric; brisk real-time pace, never slow motion; windows show only ordinary apartment buildings. Night, living room sofa: NESRIN (her sheet) scrolls her phone in the dark, phone light on her face; she stops, eyes widen, she leans in to watch a video. NESRIN is in her tired BEFORE state exactly as her sheet: messy low bun, dull greyer hair, puffy face, under-eye circles, sweaty sheen, bloated belly straining her clothes, slouched posture."
      },
      {
       "duration": 5,
@@ -361,7 +361,7 @@
       "role": "image_references"
      },
      {
-      "value": "1e49df13-20f5-4b48-b30e-a735af647c7a",
+      "value": "be55c532-2fdf-46ec-b856-78bd1efe9be1",
       "role": "image_references"
      }
     ],
@@ -369,7 +369,7 @@
     "multi_prompt": [
      {
       "duration": 3,
-      "prompt": "Disney/Pixar feature-film 3D animation exactly like the reference images: attractive natural proportions, matte smooth skin with soft subsurface glow, fine hair strands, warm cinematic light, creamy shallow depth of field; hand-keyframed acting with anticipation, follow-through and secondary motion in hair and fabric; brisk real-time pace, never slow motion; windows show only ordinary apartment buildings. Kitchen, morning sun. NESRIN (her sheet) opens the cream DENGEN box and lifts out the amber dropper bottle; close-up of the label exactly as the product sheet."
+      "prompt": "Disney/Pixar feature-film 3D animation exactly like the reference images: attractive natural proportions, matte smooth skin with soft subsurface glow, fine hair strands, warm cinematic light, creamy shallow depth of field; hand-keyframed acting with anticipation, follow-through and secondary motion in hair and fabric; brisk real-time pace, never slow motion; windows show only ordinary apartment buildings. Kitchen, morning sun. NESRIN (her sheet) opens the cream DENGEN box and lifts out the amber dropper bottle; close-up of the label exactly as the product sheet. NESRIN is in her tired BEFORE state exactly as her sheet: messy low bun, dull greyer hair, puffy face, under-eye circles, sweaty sheen, bloated belly straining her clothes, slouched posture."
      },
      {
       "duration": 3,
@@ -404,11 +404,19 @@
       "role": "image_references"
      },
      {
-      "value": "1e49df13-20f5-4b48-b30e-a735af647c7a",
+      "value": "be55c532-2fdf-46ec-b856-78bd1efe9be1",
       "role": "image_references"
      },
      {
       "value": "3af1a927-639e-4619-aba6-e69a619b7c18",
+      "role": "image_references"
+     },
+     {
+      "value": "942cac85-1119-40c5-af9f-5ef87693a8c4",
+      "role": "image_references"
+     },
+     {
+      "value": "1635db5c-a419-4c72-aa1b-12c163515235",
       "role": "image_references"
      }
     ],
@@ -416,19 +424,19 @@
     "multi_prompt": [
      {
       "duration": 3,
-      "prompt": "Disney/Pixar feature-film 3D animation exactly like the reference images: attractive natural proportions, matte smooth skin with soft subsurface glow, fine hair strands, warm cinematic light, creamy shallow depth of field; hand-keyframed acting with anticipation, follow-through and secondary motion in hair and fabric; brisk real-time pace, never slow motion; windows show only ordinary apartment buildings. Week one: ordinary day, NESRIN (her sheet) in the kitchen, shrugs, nothing special."
+      "prompt": "Disney/Pixar feature-film 3D animation exactly like the reference images: attractive natural proportions, matte smooth skin with soft subsurface glow, fine hair strands, warm cinematic light, creamy shallow depth of field; hand-keyframed acting with anticipation, follow-through and secondary motion in hair and fabric; brisk real-time pace, never slow motion; windows show only ordinary apartment buildings. Week one: ordinary day, NESRIN (her sheet) in the kitchen, shrugs, nothing special. NESRIN still in her tired BEFORE state (her sheet)."
      },
      {
       "duration": 4,
-      "prompt": "Same style. Week two: evening, NESRIN (her sheet) on the sofa suddenly realizes she has not sniffed herself all day; surprised smile, she touches her collar and laughs."
+      "prompt": "Same style. Week two: evening, NESRIN (her sheet) on the sofa suddenly realizes she has not sniffed herself all day; surprised smile, she touches her collar and laughs. NESRIN now in her MIDDLE state: less puffy, flatter belly, healthier skin, hair loosely down and shinier (middle portrait reference)."
      },
      {
       "duration": 4,
-      "prompt": "Same style. Week four: morning sun in the bedroom, NESRIN (her sheet) wakes on a perfectly dry sheet, runs her hand over it, beaming."
+      "prompt": "Same style. Week four: morning sun in the bedroom, NESRIN (her sheet) wakes on a perfectly dry sheet, runs her hand over it, beaming. NESRIN close to her final radiant state: glowing skin, soft shiny wavy hair down, rested eyes."
      },
      {
       "duration": 4,
-      "prompt": "Same style. Week six: night, KEMAL (his sheet) lifts the edge of the duvet and leans in; no green cloud at all; warm golden light; he smiles. No text, no captions, no music. Characters keep the exact faces, hair and clothes of their sheets."
+      "prompt": "Same style. Week six: night, KEMAL (his sheet) lifts the edge of the duvet and leans in; no green cloud at all; warm golden light; he smiles. No text, no captions, no music. Characters keep the exact faces, hair and clothes of their sheets. NESRIN in her final radiant state exactly as the final portrait reference: glowing skin, long soft wavy hair, burgundy satin nightgown."
      }
     ]
    }
@@ -463,7 +471,7 @@
     "multi_prompt": [
      {
       "duration": 4,
-      "prompt": "Disney/Pixar feature-film 3D animation exactly like the reference images: attractive natural proportions, matte smooth skin with soft subsurface glow, fine hair strands, warm cinematic light, creamy shallow depth of field; hand-keyframed acting with anticipation, follow-through and secondary motion in hair and fabric; brisk real-time pace, never slow motion; windows show only ordinary apartment buildings. Bedroom, warm lamp: NESRIN (her sheet) looks straight into KEMAL (his sheet)'s eyes, no longer hiding; he cups her face."
+      "prompt": "Disney/Pixar feature-film 3D animation exactly like the reference images: attractive natural proportions, matte smooth skin with soft subsurface glow, fine hair strands, warm cinematic light, creamy shallow depth of field; hand-keyframed acting with anticipation, follow-through and secondary motion in hair and fabric; brisk real-time pace, never slow motion; windows show only ordinary apartment buildings. Bedroom, warm lamp: NESRIN (her sheet) looks straight into KEMAL (his sheet)'s eyes, no longer hiding; he cups her face. NESRIN is in her final radiant state exactly as her sheet: glowing skin, long soft wavy dark hair with a few silver strands, confident upright posture, small gold hoops."
      },
      {
       "duration": 4,
@@ -506,7 +514,7 @@
     "multi_prompt": [
      {
       "duration": 4,
-      "prompt": "Disney/Pixar feature-film 3D animation exactly like the reference images: attractive natural proportions, matte smooth skin with soft subsurface glow, fine hair strands, warm cinematic light, creamy shallow depth of field; hand-keyframed acting with anticipation, follow-through and secondary motion in hair and fabric; brisk real-time pace, never slow motion; windows show only ordinary apartment buildings. Close-up: three DENGEN amber dropper bottles and the cream DENGEN box on the living-room coffee table, tied with a red gift ribbon, labels exactly as the product sheet."
+      "prompt": "Disney/Pixar feature-film 3D animation exactly like the reference images: attractive natural proportions, matte smooth skin with soft subsurface glow, fine hair strands, warm cinematic light, creamy shallow depth of field; hand-keyframed acting with anticipation, follow-through and secondary motion in hair and fabric; brisk real-time pace, never slow motion; windows show only ordinary apartment buildings. Close-up: three DENGEN amber dropper bottles and the cream DENGEN box on the living-room coffee table, tied with a red gift ribbon, labels exactly as the product sheet. NESRIN is in her final radiant state exactly as her sheet: glowing skin, long soft wavy dark hair with a few silver strands, confident upright posture, small gold hoops."
      },
      {
       "duration": 4,
