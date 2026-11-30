@@ -40,3 +40,4 @@
 | **Son** (ışıldayan) | 12: 4.–6. hafta, 13–14 | `1e49df13-20f5-4b48-b30e-a735af647c7a` (sayfa), `1635db5c-a419-4c72-aa1b-12c163515235` (portre) |
 
 Dönüşüm kilo değil enerji, cilt, saç ve duruş üzerinden anlatılır (Meta önce/sonra kuralı).
+- Kling Omni (kling_o3_image_reference): multi_shots/multi_prompt KULLANMA, işler 'Something went wrong' ile düşüyor. Her sahne ayrı iş, tek prompt, referanslara 'image 1/2/3' diye atıf. Referanslar JPG (dengen/referans/jpg). Standart mod ~1 kredi/sn.
