@@ -1,0 +1,572 @@
+{
+ "satirlar": [
+  [
+   "Kocam beni genç bir kızla aldatmadı",
+   0.0
+  ],
+  [
+   "Beni kırk dokuzluk komşum Sevim'le aldattı",
+   4.04
+  ],
+  [
+   "Ben elli bir yaşındayım",
+   9.38
+  ],
+  [
+   "O benden iki yaş küçük",
+   11.82
+  ],
+  [
+   "Ama on yaş genç görünüyor",
+   14.02
+  ],
+  [
+   "Bir pazar gecesi kocam duştaydı",
+   16.36
+  ],
+  [
+   "Telefonunda Sevim'den mesaj vardı",
+   18.86
+  ],
+  [
+   "\"Dün geceyi unutamıyorum\" diyordu",
+   21.0
+  ],
+  [
+   "Dört aylık mesajlar",
+   23.48
+  ],
+  [
+   "Otel fişleri, fotoğraflar",
+   25.56
+  ],
+  [
+   "Sevim hep onun yanındaymış",
+   27.88
+  ],
+  [
+   "O gece hiçbir şey söylemedim",
+   29.86
+  ],
+  [
+   "Duştan çıkıp alnımdan öptü",
+   32.2
+  ],
+  [
+   "İyi geceler deyip arkasını döndü",
+   34.44
+  ],
+  [
+   "Ben sabaha kadar tavana baktım",
+   36.76
+  ],
+  [
+   "Sonra Sevim'in fotoğraflarına baktım",
+   38.96
+  ],
+  [
+   "Ve asıl o zaman çöktüm",
+   41.38
+  ],
+  [
+   "Sevim kırk dokuzunda otuz gibi",
+   45.580000000000005
+  ],
+  [
+   "Ben elli birimde terden sırılsıklam",
+   47.84
+  ],
+  [
+   "Menopozla on iki kilo aldım",
+   51.4
+  ],
+  [
+   "Her sabah yüzüm şiş uyanıyorum",
+   52.8
+  ],
+  [
+   "İki yıldır fotoğraf çektirmiyorum",
+   54.72
+  ],
+  [
+   "Bol tişörtlerle kendimi saklıyorum",
+   56.9
+  ],
+  [
+   "Üç hafta sonra annem aradı",
+   59.48
+  ],
+  [
+   "Masada küçük koyu bir şişe vardı",
+   61.48
+  ],
+  [
+   "İçindeki damlalar bal rengindeydi",
+   63.62
+  ],
+  [
+   "Sevim'e sormuş, bunu kullanıyormuş",
+   67.18
+  ],
+  [
+   "Şişeyi bana doğru itti",
+   69.72
+  ],
+  [
+   "\"Sorun dışarıda değil, içeride kızım\"",
+   72.04
+  ],
+  [
+   "\"Onun kullandığını kullanmam\" dedim",
+   74.97
+  ],
+  [
+   "Annem elimi tuttu",
+   77.68
+  ],
+  [
+   "İki gün tezgâhta baktım",
+   79.36
+  ],
+  [
+   "Sabah on beş, akşam on beş damla",
+   81.52
+  ],
+  [
+   "İlk hafta sabaha kadar kuru uyudum",
+   83.98
+  ],
+  [
+   "Kendimi hafif hissettim",
+   86.36
+  ],
+  [
+   "İkinci hafta yüzümün şişliği indi",
+   88.14
+  ],
+  [
+   "Üçüncü hafta kotumun düğmesi kapandı",
+   90.7
+  ],
+  [
+   "Beşinci hafta kırmızı elbisemi denedim",
+   93.3
+  ],
+  [
+   "İki yıldır kapanmayan fermuar",
+   96.66
+  ],
+  [
+   "Bu kez kapandı",
+   100.1
+  ],
+  [
+   "Kızımın mezuniyetinde kocam dört sıra öndeydi",
+   101.52
+  ],
+  [
+   "Arkasını dönüp baktı",
+   105.78
+  ],
+  [
+   "Yüzündeki ifade tamamen değişti",
+   108.6
+  ],
+  [
+   "Hayıt, karayılan, melisa, adaçayı",
+   111.52
+  ],
+  [
+   "Şerbetçi otu, magnezyum, B6, hepsi tek şişede",
+   113.32
+  ],
+  [
+   "Onun için başlamadım, kendim için devam ediyorum",
+   116.58
+  ],
+  [
+   "Dengen'de üç alana bir hediye",
+   119.94
+  ]
+ ],
+ "planlar": [
+  [
+   1,
+   0.0,
+   1.347,
+   "Kocam beni genç bir kızla aldatmadı"
+  ],
+  [
+   2,
+   1.347,
+   2.693,
+   "Kocam beni genç bir kızla aldatmadı"
+  ],
+  [
+   3,
+   2.693,
+   4.04,
+   "Kocam beni genç bir kızla aldatmadı"
+  ],
+  [
+   4,
+   4.04,
+   6.71,
+   "Beni kırk dokuzluk komşum Sevim'le aldattı"
+  ],
+  [
+   5,
+   6.71,
+   9.38,
+   "Beni kırk dokuzluk komşum Sevim'le aldattı"
+  ],
+  [
+   6,
+   9.38,
+   11.82,
+   "Ben elli bir yaşındayım"
+  ],
+  [
+   7,
+   11.82,
+   12.92,
+   "O benden iki yaş küçük"
+  ],
+  [
+   8,
+   12.92,
+   14.02,
+   "O benden iki yaş küçük"
+  ],
+  [
+   9,
+   14.02,
+   16.36,
+   "Ama on yaş genç görünüyor"
+  ],
+  [
+   10,
+   16.36,
+   18.86,
+   "Bir pazar gecesi kocam duştaydı"
+  ],
+  [
+   11,
+   18.86,
+   19.93,
+   "Telefonunda Sevim'den mesaj vardı"
+  ],
+  [
+   12,
+   19.93,
+   21.0,
+   "Telefonunda Sevim'den mesaj vardı"
+  ],
+  [
+   13,
+   21.0,
+   23.48,
+   "\"Dün geceyi unutamıyorum\" diyordu"
+  ],
+  [
+   14,
+   23.48,
+   24.52,
+   "Dört aylık mesajlar"
+  ],
+  [
+   15,
+   24.52,
+   25.56,
+   "Dört aylık mesajlar"
+  ],
+  [
+   16,
+   25.56,
+   27.88,
+   "Otel fişleri, fotoğraflar"
+  ],
+  [
+   17,
+   27.88,
+   28.87,
+   "Sevim hep onun yanındaymış"
+  ],
+  [
+   18,
+   28.87,
+   29.86,
+   "Sevim hep onun yanındaymış"
+  ],
+  [
+   19,
+   29.86,
+   32.2,
+   "O gece hiçbir şey söylemedim"
+  ],
+  [
+   20,
+   32.2,
+   32.947,
+   "Duştan çıkıp alnımdan öptü"
+  ],
+  [
+   21,
+   32.947,
+   33.693,
+   "Duştan çıkıp alnımdan öptü"
+  ],
+  [
+   22,
+   33.693,
+   34.44,
+   "Duştan çıkıp alnımdan öptü"
+  ],
+  [
+   23,
+   34.44,
+   36.76,
+   "İyi geceler deyip arkasını döndü"
+  ],
+  [
+   24,
+   36.76,
+   38.96,
+   "Ben sabaha kadar tavana baktım"
+  ],
+  [
+   25,
+   38.96,
+   40.17,
+   "Sonra Sevim'in fotoğraflarına baktım"
+  ],
+  [
+   26,
+   40.17,
+   41.38,
+   "Sonra Sevim'in fotoğraflarına baktım"
+  ],
+  [
+   27,
+   41.38,
+   42.78,
+   "Ve asıl o zaman çöktüm"
+  ],
+  [
+   28,
+   42.78,
+   44.18,
+   "Ve asıl o zaman çöktüm"
+  ],
+  [
+   29,
+   44.18,
+   45.58,
+   "Ve asıl o zaman çöktüm"
+  ],
+  [
+   30,
+   45.58,
+   47.84,
+   "Sevim kırk dokuzunda otuz gibi"
+  ],
+  [
+   31,
+   47.84,
+   51.4,
+   "Ben elli birimde terden sırılsıklam"
+  ],
+  [
+   32,
+   51.4,
+   52.8,
+   "Menopozla on iki kilo aldım"
+  ],
+  [
+   33,
+   52.8,
+   53.76,
+   "Her sabah yüzüm şiş uyanıyorum"
+  ],
+  [
+   34,
+   53.76,
+   54.72,
+   "Her sabah yüzüm şiş uyanıyorum"
+  ],
+  [
+   35,
+   54.72,
+   56.9,
+   "İki yıldır fotoğraf çektirmiyorum"
+  ],
+  [
+   36,
+   56.9,
+   59.48,
+   "Bol tişörtlerle kendimi saklıyorum"
+  ],
+  [
+   37,
+   59.48,
+   61.48,
+   "Üç hafta sonra annem aradı"
+  ],
+  [
+   38,
+   61.48,
+   62.55,
+   "Masada küçük koyu bir şişe vardı"
+  ],
+  [
+   39,
+   62.55,
+   63.62,
+   "Masada küçük koyu bir şişe vardı"
+  ],
+  [
+   40,
+   63.62,
+   67.18,
+   "İçindeki damlalar bal rengindeydi"
+  ],
+  [
+   41,
+   67.18,
+   69.72,
+   "Sevim'e sormuş, bunu kullanıyormuş"
+  ],
+  [
+   42,
+   69.72,
+   72.04,
+   "Şişeyi bana doğru itti"
+  ],
+  [
+   43,
+   72.04,
+   73.505,
+   "\"Sorun dışarıda değil, içeride kızım\""
+  ],
+  [
+   44,
+   73.505,
+   74.97,
+   "\"Sorun dışarıda değil, içeride kızım\""
+  ],
+  [
+   45,
+   74.97,
+   77.68,
+   "\"Onun kullandığını kullanmam\" dedim"
+  ],
+  [
+   46,
+   77.68,
+   79.36,
+   "Annem elimi tuttu"
+  ],
+  [
+   47,
+   79.36,
+   81.52,
+   "İki gün tezgâhta baktım"
+  ],
+  [
+   48,
+   81.52,
+   83.98,
+   "Sabah on beş, akşam on beş damla"
+  ],
+  [
+   49,
+   83.98,
+   86.36,
+   "İlk hafta sabaha kadar kuru uyudum"
+  ],
+  [
+   50,
+   86.36,
+   88.14,
+   "Kendimi hafif hissettim"
+  ],
+  [
+   51,
+   88.14,
+   90.7,
+   "İkinci hafta yüzümün şişliği indi"
+  ],
+  [
+   52,
+   90.7,
+   93.3,
+   "Üçüncü hafta kotumun düğmesi kapandı"
+  ],
+  [
+   53,
+   93.3,
+   96.66,
+   "Beşinci hafta kırmızı elbisemi denedim"
+  ],
+  [
+   54,
+   96.66,
+   100.1,
+   "İki yıldır kapanmayan fermuar"
+  ],
+  [
+   55,
+   100.1,
+   101.52,
+   "Bu kez kapandı"
+  ],
+  [
+   56,
+   101.52,
+   103.65,
+   "Kızımın mezuniyetinde kocam dört sıra öndeydi"
+  ],
+  [
+   57,
+   103.65,
+   105.78,
+   "Kızımın mezuniyetinde kocam dört sıra öndeydi"
+  ],
+  [
+   58,
+   105.78,
+   108.6,
+   "Arkasını dönüp baktı"
+  ],
+  [
+   59,
+   108.6,
+   111.52,
+   "Yüzündeki ifade tamamen değişti"
+  ],
+  [
+   60,
+   111.52,
+   113.32,
+   "Hayıt, karayılan, melisa, adaçayı"
+  ],
+  [
+   61,
+   113.32,
+   116.58,
+   "Şerbetçi otu, magnezyum, B6, hepsi tek şişede"
+  ],
+  [
+   62,
+   116.58,
+   119.94,
+   "Onun için başlamadım, kendim için devam ediyorum"
+  ],
+  [
+   63,
+   119.94,
+   122.04,
+   "Dengen'de üç alana bir hediye"
+  ]
+ ]
+}
