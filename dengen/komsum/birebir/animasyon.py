@@ -1,0 +1,76 @@
+import json
+M={1:"the woman in bed slowly turns her head and smiles at the man, he blinks; slight blanket movement",
+2:"her eyes widen slowly in shock, she blinks once, lips tremble slightly",
+3:"the woman in bed looks back over her shoulder with a smug smile, the man shifts slightly",
+4:"tears roll down her cheeks, her face crumples as she starts crying",
+5:"extreme close-up of the eye: a tear wells up and slowly rolls down, eyelid blinks",
+6:"she stands still at the party, breathing, glancing nervously around; guests move softly in the background",
+7:"the glamorous woman laughs and tilts her head while talking to the men, holding her glass",
+8:"she looks on sadly, swallows, eyes glistening",
+9:"the glamorous woman gestures gracefully and smiles confidently, hair moving",
+10:"the man under the shower moves slightly, water streams down the glass, steam drifts",
+11:"her hand reaches slowly toward the glowing phone on the nightstand and picks it up",
+12:"her eyes move across the phone screen, growing wider, the screen light flickers on her face",
+13:"the thumb slowly scrolls the chat messages on the phone",
+14:"the finger swipes slowly, the photo on the phone slides slightly",
+15:"the finger swipes slowly to the next photo on the phone",
+16:"she stares at the phone in disbelief, her lips part, breathing heavily",
+17:"slow push-in on her face in profile, a tear runs down her cheek",
+18:"she sits on the edge of the bed, shoulders drop, she lowers her head",
+19:"she sits silently on the bed, breathing slowly, staring at the floor",
+20:"the man walks out of the bathroom toward her, drying his hair; she looks up",
+21:"the man gently kisses her forehead, she looks up with sad eyes",
+22:"the man smiles and leans in, she forces a weak smile",
+23:"the man lies down and turns his back, she stays still looking ahead",
+24:"she lies awake in bed staring at the ceiling, blinks slowly, moonlight on her face",
+25:"she lies on her side in the dark, eyes open, breathing slowly",
+26:"the thumb scrolls the photo on the phone slowly",
+27:"she looks at the phone screen, her eyes fill with tears",
+28:"in profile, a tear slides down her cheek, she closes her eyes",
+29:"her face crumples, she starts to cry silently, lips trembling",
+30:"the glamorous woman walks confidently toward the camera in the sunny garden, hair swaying",
+31:"she wipes sweat from her forehead with the back of her hand, tired",
+32:"she looks down at her belly and tugs her shirt, sighs",
+33:"she rubs her puffy eye with her fingers, tired morning face",
+34:"she splashes water on her face over the sink, water droplets fly",
+35:"she stands awkwardly as people take photos around her, she turns her face away",
+36:"she pushes the shopping cart slowly down the aisle, pulling her baggy t-shirt",
+37:"she answers the phone, her eyes widen in surprise",
+38:"the mother smiles warmly behind the table and gently slides the bottle forward",
+39:"slow push-in on the bottle on the table, warm light glints on the glass",
+40:"a golden drop slowly falls from the glass pipette into the bottle neck",
+41:"she leans in and stares closely at the bottle, eyebrows raised",
+42:"a finger slowly pushes the bottle across the table toward the camera",
+43:"the mother speaks earnestly, nodding gently",
+44:"the hand slowly turns the bottle to show the label, light glints",
+45:"she frowns and shakes her head stubbornly, lips pressed together",
+46:"the mother reaches across the counter and holds her hand",
+47:"she glances at the bottle on the counter while holding her mug, thinking",
+48:"she squeezes the dropper and golden drops fall, she watches carefully",
+49:"she walks through the bathroom door",
+50:"she touches her stomach and looks relieved, a small smile",
+51:"she turns her face in the mirror, touching her slimmer jawline, surprised",
+52:"she buttons her jeans easily and looks down smiling",
+53:"she adjusts the red dress in front of the mirror, turning slightly",
+54:"the zipper of the red dress glides up smoothly",
+55:"she looks at herself, eyes widen with joy, a tear of happiness",
+56:"she walks forward down the aisle of the auditorium, people turn their heads",
+57:"the man sitting in the audience slowly turns his head",
+58:"the man's eyes widen and his mouth opens slightly in amazement",
+59:"she smiles calmly and confidently, hair moving slightly",
+60:"the glass bubbles with herbs float gently around the bottle, golden sparkles drift",
+61:"slow push-in on the bottle among the herbs, warm light glints",
+62:"she smiles warmly at the camera holding the bottle, then raises it slightly",
+63:"slow push-in on the bottle, light glints on the glass and silver dropper"}
+fix={l.split('\t')[0]:l.split('\t')[1] for l in open('isler_fix.tsv').read().split('\n') if l}
+base={l.split('\t')[0]:l.split('\t')[1] for l in open('isler.tsv').read().split('\n') if l}
+base.update(fix)
+z=json.load(open('zamanlama.json'))['planlar']
+reqs=[]
+for n,a,b,s in z:
+    d=3 if b-a<=3.05 else 4
+    pr=("Animate image 1 exactly as it is: keep the exact composition, characters, faces, hair, clothes, lighting, colors and 3D Pixar-style rendering; the video starts on this exact frame. "
+        f"Single continuous shot, subtle natural motion: {M[n]}. Camera almost static with a very slow push-in. No text, no captions, no cuts.")
+    reqs.append({"index":n,"params":{"model":"kling_o3_image_reference","mode":"std","duration":d,"aspect_ratio":"9:16","medias":[{"value":base[str(n)],"role":"image_references"}],"prompt":pr}})
+json.dump(reqs,open('/tmp/claude-0/-home-user-Claude/9c49373a-c715-5639-9f70-8af4efb1438c/scratchpad/gen/anim.json','w'),ensure_ascii=False)
+print(len(reqs))
