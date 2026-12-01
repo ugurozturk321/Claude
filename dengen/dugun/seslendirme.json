@@ -1,0 +1,285 @@
+{
+ "satirlar": [
+  [
+   "A",
+   "Kızımın düğününde, nişanda herkesin önünde bana gülen dünürüm yanıma geldi… ve kulağıma eğilip bir şey sordu."
+  ],
+  [
+   "A",
+   "O gece herkesin önünde ikinci kez rezil olmamamın tek sebebi, kız kardeşimin altı hafta önce getirdiği şeydi. Anlatayım."
+  ],
+  [
+   "A",
+   "Kızımın nişanıydı. Yüzükler takılırken birden sıcak bastı. Ensemden, alnımdan ter boşandı. Makyajım aktı. Elbisemin koltuk altları sırılsıklam oldu."
+  ],
+  [
+   "N",
+   "Ayten Hanım, siz biraz oturun isterseniz. Yaşımız geldi artık, değil mi?"
+  ],
+  [
+   "A",
+   "Herkes güldü. Kameraman her şeyi çekti."
+  ],
+  [
+   "E",
+   "Anne… düğünde de böyle olursa ne yapacağız?"
+  ],
+  [
+   "A",
+   "Düğüne altı hafta vardı. Düğünden değil, kendi vücudumdan korkuyordum. Geceleri terden uyanıyor, gündüz kokumdan çekiniyordum."
+  ],
+  [
+   "A",
+   "Binlerce lira verdim. Ter kremleri, pudralar, yelpazeler… Banyo tezgâhım eczane rafına dönmüştü. Hiçbiri işe yaramadı. Hepsi sadece dışarıyı kapatıyordu."
+  ],
+  [
+   "A",
+   "Düğün elbisemin provasında terzi fermuarı çekti. Kapanmadı. Kabinde oturup ağladım. Tam o an kız kardeşim Hülya aradı. Yirmi iki yıldır Almanya'da eczacı."
+  ],
+  [
+   "H",
+   "Hazırlıklar nasıl gidiyor abla?"
+  ],
+  [
+   "A",
+   "Gidemem Hülya. Annemize benzedim. Ne sürsem akıp gidiyor, elbise kapanmıyor…"
+  ],
+  [
+   "H",
+   "Geliyorum. Tartışma."
+  ],
+  [
+   "A",
+   "Üç gün sonra kapımdaydı. Elinde hiç görmediğim bir kutu vardı."
+  ],
+  [
+   "H",
+   "Almanya'da eczanede menopozdaki kadınlara ilk bunu öneriyoruz: karayılan otu. Sen dışarıyı kapatıyorsun abla. Sorun içeride."
+  ],
+  [
+   "H",
+   "Menopozda beynindeki termostat şaşırıyor. Vücudun yanıyor sanıp alarm veriyor. Sıcak basması, ter, koku hep bundan."
+  ],
+  [
+   "H",
+   "Karayılan otu termostatı yatıştırır. Adaçayı teri keser. Melisa geceleri sinirini yatıştırır. Magnezyumla B6 da o şişkinliğe, yorgunluğa iyi gelir. Hepsi tek şişede: Dengen."
+  ],
+  [
+   "A",
+   "Düğüne altı hafta var Hülya. Mucize mi bekleyeyim?"
+  ],
+  [
+   "H",
+   "Sabah on beş, akşam on beş damla. Bir bardak suya. Hormonsuz, şekersiz, alkolsüz. Bekle ve gör."
+  ],
+  [
+   "A",
+   "İlk hafta bir şey olmadı. Şüpheliydim. Onuncu gece sabaha kadar uyudum. Çarşaf kupkuruydu. Hülya'ya yazdım: bu nasıl oldu?"
+  ],
+  [
+   "H",
+   "İçeriden çalışıyor abla. Deodorantlar o yüzden hiç işe yaramadı."
+  ],
+  [
+   "A",
+   "Dördüncü hafta terzi fermuarı çekti. Tek seferde kapandı. Aynada kırklarımdaki kadını gördüm."
+  ],
+  [
+   "A",
+   "Düğün gecesi sadece biraz ruj sürdüm. Pudraya bile gerek duymadım."
+  ],
+  [
+   "N",
+   "Ayten Hanım, bu sefer yelpaze getirdiniz mi?"
+  ],
+  [
+   "A",
+   "Gerek kalmadı Nermin Hanım."
+  ],
+  [
+   "A",
+   "Salon fırın gibiydi. Ben halayın başını çektim. Gece yarısı tuvalete gidip aynaya baktım. Kupkuru. Makyajım yerli yerinde. Döndüğümde Nermin Hanım'ın rimeli yanaklarına akmıştı. Yelpazesi yetmiyordu."
+  ],
+  [
+   "A",
+   "Siz biraz oturun isterseniz Nermin Hanım."
+  ],
+  [
+   "N",
+   "Ayten Hanım… siz nasıl bu kadar ferahsınız? Sırrınız ne?"
+  ],
+  [
+   "A",
+   "Dengen. Kız kardeşim eczacı, Almanya'da kadınlara bunu öneriyorlarmış."
+  ],
+  [
+   "N",
+   "Nasıl yazılıyor? Dur, şimdi bakıyorum…"
+  ],
+  [
+   "A",
+   "İlk dansta kızım bana baktı ve gülümsedi. Bugün düğün fotoğraflarına bakıyorum. Hiçbirinde saklanmıyorum."
+  ],
+  [
+   "A",
+   "Dengen'de üç alana bir hediye. Bu dönemden geçen birini tanıyorsan, bunu ona gönder. Büyük gününden önce."
+  ]
+ ],
+ "dialogue": [
+  {
+   "text": "Kızımın düğününde, nişanda herkesin önünde bana gülen dünürüm yanıma geldi… ve kulağıma eğilip bir şey sordu.",
+   "voice_type": "element",
+   "voice_id": "57c64066-2378-472a-9d00-1d04fb75ee6d"
+  },
+  {
+   "text": "O gece herkesin önünde ikinci kez rezil olmamamın tek sebebi, kız kardeşimin altı hafta önce getirdiği şeydi. Anlatayım.",
+   "voice_type": "element",
+   "voice_id": "57c64066-2378-472a-9d00-1d04fb75ee6d"
+  },
+  {
+   "text": "Kızımın nişanıydı. Yüzükler takılırken birden sıcak bastı. Ensemden, alnımdan ter boşandı. Makyajım aktı. Elbisemin koltuk altları sırılsıklam oldu.",
+   "voice_type": "element",
+   "voice_id": "57c64066-2378-472a-9d00-1d04fb75ee6d"
+  },
+  {
+   "text": "Ayten Hanım, siz biraz oturun isterseniz. Yaşımız geldi artık, değil mi?",
+   "voice_type": "element",
+   "voice_id": "d19daae8-cbff-4951-8f59-665a76bc1f04"
+  },
+  {
+   "text": "Herkes güldü. Kameraman her şeyi çekti.",
+   "voice_type": "element",
+   "voice_id": "57c64066-2378-472a-9d00-1d04fb75ee6d"
+  },
+  {
+   "text": "Anne… düğünde de böyle olursa ne yapacağız?",
+   "voice_type": "preset",
+   "voice_id": "a3ce02fe-4d3e-55bc-b4d4-a4801b9acdb4"
+  },
+  {
+   "text": "Düğüne altı hafta vardı. Düğünden değil, kendi vücudumdan korkuyordum. Geceleri terden uyanıyor, gündüz kokumdan çekiniyordum.",
+   "voice_type": "element",
+   "voice_id": "57c64066-2378-472a-9d00-1d04fb75ee6d"
+  },
+  {
+   "text": "Binlerce lira verdim. Ter kremleri, pudralar, yelpazeler… Banyo tezgâhım eczane rafına dönmüştü. Hiçbiri işe yaramadı. Hepsi sadece dışarıyı kapatıyordu.",
+   "voice_type": "element",
+   "voice_id": "57c64066-2378-472a-9d00-1d04fb75ee6d"
+  },
+  {
+   "text": "Düğün elbisemin provasında terzi fermuarı çekti. Kapanmadı. Kabinde oturup ağladım. Tam o an kız kardeşim Hülya aradı. Yirmi iki yıldır Almanya'da eczacı.",
+   "voice_type": "element",
+   "voice_id": "57c64066-2378-472a-9d00-1d04fb75ee6d"
+  },
+  {
+   "text": "Hazırlıklar nasıl gidiyor abla?",
+   "voice_type": "element",
+   "voice_id": "041005ad-2ca0-4657-a7f6-c28bd1eff16e"
+  },
+  {
+   "text": "Gidemem Hülya. Annemize benzedim. Ne sürsem akıp gidiyor, elbise kapanmıyor…",
+   "voice_type": "element",
+   "voice_id": "57c64066-2378-472a-9d00-1d04fb75ee6d"
+  },
+  {
+   "text": "Geliyorum. Tartışma.",
+   "voice_type": "element",
+   "voice_id": "041005ad-2ca0-4657-a7f6-c28bd1eff16e"
+  },
+  {
+   "text": "Üç gün sonra kapımdaydı. Elinde hiç görmediğim bir kutu vardı.",
+   "voice_type": "element",
+   "voice_id": "57c64066-2378-472a-9d00-1d04fb75ee6d"
+  },
+  {
+   "text": "Almanya'da eczanede menopozdaki kadınlara ilk bunu öneriyoruz: karayılan otu. Sen dışarıyı kapatıyorsun abla. Sorun içeride.",
+   "voice_type": "element",
+   "voice_id": "041005ad-2ca0-4657-a7f6-c28bd1eff16e"
+  },
+  {
+   "text": "Menopozda beynindeki termostat şaşırıyor. Vücudun yanıyor sanıp alarm veriyor. Sıcak basması, ter, koku hep bundan.",
+   "voice_type": "element",
+   "voice_id": "041005ad-2ca0-4657-a7f6-c28bd1eff16e"
+  },
+  {
+   "text": "Karayılan otu termostatı yatıştırır. Adaçayı teri keser. Melisa geceleri sinirini yatıştırır. Magnezyumla B6 da o şişkinliğe, yorgunluğa iyi gelir. Hepsi tek şişede: Dengen.",
+   "voice_type": "element",
+   "voice_id": "041005ad-2ca0-4657-a7f6-c28bd1eff16e"
+  },
+  {
+   "text": "Düğüne altı hafta var Hülya. Mucize mi bekleyeyim?",
+   "voice_type": "element",
+   "voice_id": "57c64066-2378-472a-9d00-1d04fb75ee6d"
+  },
+  {
+   "text": "Sabah on beş, akşam on beş damla. Bir bardak suya. Hormonsuz, şekersiz, alkolsüz. Bekle ve gör.",
+   "voice_type": "element",
+   "voice_id": "041005ad-2ca0-4657-a7f6-c28bd1eff16e"
+  },
+  {
+   "text": "İlk hafta bir şey olmadı. Şüpheliydim. Onuncu gece sabaha kadar uyudum. Çarşaf kupkuruydu. Hülya'ya yazdım: bu nasıl oldu?",
+   "voice_type": "element",
+   "voice_id": "57c64066-2378-472a-9d00-1d04fb75ee6d"
+  },
+  {
+   "text": "İçeriden çalışıyor abla. Deodorantlar o yüzden hiç işe yaramadı.",
+   "voice_type": "element",
+   "voice_id": "041005ad-2ca0-4657-a7f6-c28bd1eff16e"
+  },
+  {
+   "text": "Dördüncü hafta terzi fermuarı çekti. Tek seferde kapandı. Aynada kırklarımdaki kadını gördüm.",
+   "voice_type": "element",
+   "voice_id": "57c64066-2378-472a-9d00-1d04fb75ee6d"
+  },
+  {
+   "text": "Düğün gecesi sadece biraz ruj sürdüm. Pudraya bile gerek duymadım.",
+   "voice_type": "element",
+   "voice_id": "57c64066-2378-472a-9d00-1d04fb75ee6d"
+  },
+  {
+   "text": "Ayten Hanım, bu sefer yelpaze getirdiniz mi?",
+   "voice_type": "element",
+   "voice_id": "d19daae8-cbff-4951-8f59-665a76bc1f04"
+  },
+  {
+   "text": "Gerek kalmadı Nermin Hanım.",
+   "voice_type": "element",
+   "voice_id": "57c64066-2378-472a-9d00-1d04fb75ee6d"
+  },
+  {
+   "text": "Salon fırın gibiydi. Ben halayın başını çektim. Gece yarısı tuvalete gidip aynaya baktım. Kupkuru. Makyajım yerli yerinde. Döndüğümde Nermin Hanım'ın rimeli yanaklarına akmıştı. Yelpazesi yetmiyordu.",
+   "voice_type": "element",
+   "voice_id": "57c64066-2378-472a-9d00-1d04fb75ee6d"
+  },
+  {
+   "text": "Siz biraz oturun isterseniz Nermin Hanım.",
+   "voice_type": "element",
+   "voice_id": "57c64066-2378-472a-9d00-1d04fb75ee6d"
+  },
+  {
+   "text": "Ayten Hanım… siz nasıl bu kadar ferahsınız? Sırrınız ne?",
+   "voice_type": "element",
+   "voice_id": "d19daae8-cbff-4951-8f59-665a76bc1f04"
+  },
+  {
+   "text": "Dengen. Kız kardeşim eczacı, Almanya'da kadınlara bunu öneriyorlarmış.",
+   "voice_type": "element",
+   "voice_id": "57c64066-2378-472a-9d00-1d04fb75ee6d"
+  },
+  {
+   "text": "Nasıl yazılıyor? Dur, şimdi bakıyorum…",
+   "voice_type": "element",
+   "voice_id": "d19daae8-cbff-4951-8f59-665a76bc1f04"
+  },
+  {
+   "text": "İlk dansta kızım bana baktı ve gülümsedi. Bugün düğün fotoğraflarına bakıyorum. Hiçbirinde saklanmıyorum.",
+   "voice_type": "element",
+   "voice_id": "57c64066-2378-472a-9d00-1d04fb75ee6d"
+  },
+  {
+   "text": "Dengen'de üç alana bir hediye. Bu dönemden geçen birini tanıyorsan, bunu ona gönder. Büyük gününden önce.",
+   "voice_type": "element",
+   "voice_id": "57c64066-2378-472a-9d00-1d04fb75ee6d"
+  }
+ ]
+}
