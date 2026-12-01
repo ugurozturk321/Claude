@@ -42,13 +42,11 @@ for n,a,b,s in z:
 lst=open(f'{TMP}/liste.txt','w')
 for (n,fr),(_,a,b,s) in zip(segs,z):
     cap=caption(n,parcalar[n])
-    img=f'{B}/plan/p{n:02d}.png';o=f'{TMP}/s{n:02d}.mp4'
-    # dolduracak şekilde ölçekle, sonra yavaş zoom (1.0 -> 1.08)
-    vf=(f"scale={W*2}:{H*2}:force_original_aspect_ratio=increase,crop={W*2}:{H*2},"
-        f"zoompan=z='1+0.08*on/{max(fr,1)}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={fr}:s={W}x{H}:fps={FPS}[v];[v][1:v]overlay=0:0,format=yuv420p")
-    subprocess.run(['ffmpeg','-nostdin','-loglevel','error','-y','-loop','1','-i',img,'-i',cap,'-filter_complex',vf,'-frames:v',str(fr),'-r',str(FPS),'-c:v','libx264','-preset','veryfast','-crf','19',o],check=True)
+    clip=f'{B}/klip/k{n:02d}.mp4';o=f'{TMP}/s{n:02d}.mp4'
+    vf=(f"[0:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},tpad=stop_mode=clone:stop_duration=2,setpts=PTS-STARTPTS[v];[v][1:v]overlay=0:0,format=yuv420p")
+    subprocess.run(['ffmpeg','-nostdin','-loglevel','error','-y','-i',clip,'-i',cap,'-filter_complex',vf,'-frames:v',str(fr),'-an','-c:v','libx264','-preset','veryfast','-crf','18',o],check=True)
     lst.write(f"file '{o}'\n")
 lst.close()
 subprocess.run(['ffmpeg','-nostdin','-loglevel','error','-y','-f','concat','-safe','0','-i',f'{TMP}/liste.txt','-i',B+'/ses/komsum.mp3',
-    '-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','192k','-af','loudnorm=I=-14:TP=-1','-shortest',OUT+'/komsum_taslak_v2.mp4'],check=True)
+    '-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','192k','-af','loudnorm=I=-14:TP=-1','-shortest',OUT+'/komsum_v3.mp4'],check=True)
 print('ok')
