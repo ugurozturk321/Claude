@@ -3,13 +3,13 @@
 ## Suno ayarları
 - Mode: Advanced · v6
 - Vocal Gender: Female
-- Duration: Custom 3:30
+- Duration: Custom 3:00
 - Weirdness: %35 civarı · Max Mode: Off
 - Exclude styles: `male vocals, rap, english, choir, long intro`
 
 **Styles:**
 ```
-Turkish emotional pop ballad, solo female vocal 50 years old, warm slightly husky voice, confessional storytelling, fast lyrical delivery, piano, strings, soft drums, darbuka and wedding hall atmosphere in the bridge, 100 BPM, no intro, vocals start immediately, uplifting ending
+upbeat Turkish pop storytelling song, solo female vocal 50 years old, warm confident voice, fast rhythmic lyrical delivery, driving beat, 120 BPM, piano, strings, punchy drums, darbuka and wedding party energy in the bridge, no intro, vocals start immediately, energetic uplifting ending
 ```
 
 **Lyrics:**
@@ -114,3 +114,8 @@ Bu dönemden geçen birini tanıyorsan
 Büyük gününden önce ona gönder
 Dengen'de üç alana bir hediye
 ```
+
+## Kurgu notu (akışkan versiyon)
+- Plan süresi ~1,2–1,5 sn (Limforia temposu). Her 5 sn'lik Kling klibi 2–3 ayrı plana bölünür.
+- Aynı klipten ardışık iki planda farklı zaman aralığı + yakın plan (punch-in %20–30) kullanılır, böylece tekrar hissi olmaz.
+- Kesmeler müziğin vuruşlarına oturtulur.
