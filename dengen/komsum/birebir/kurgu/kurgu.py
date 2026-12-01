@@ -48,5 +48,5 @@ for (n,fr),(_,a,b,s) in zip(segs,z):
     lst.write(f"file '{o}'\n")
 lst.close()
 subprocess.run(['ffmpeg','-nostdin','-loglevel','error','-y','-f','concat','-safe','0','-i',f'{TMP}/liste.txt','-i',B+'/ses/komsum.mp3',
-    '-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','192k','-af','loudnorm=I=-14:TP=-1','-shortest',OUT+'/komsum_v3.mp4'],check=True)
+    '-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','192k','-af','loudnorm=I=-14:TP=-1','-shortest',OUT+'/komsum_v4.mp4'],check=True)
 print('ok')
