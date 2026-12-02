@@ -17,10 +17,18 @@ Sonra Dengen'le tanıştım 🌿
 Hayıt, karayılan, melisa, adaçayı ve şerbetçi otu özü + magnezyum ve B6, hepsi tek şişede.
 Hormon içermez. Sabah 15, akşam 15 damla, bir bardak suya.
 
+İlk hafta pek bir şey fark etmedim.
+İkinci hafta bir akşam durdum: bütün gün kendimi koklamamıştım. 🥹
+Dördüncü hafta sabaha kadar kuru çarşafta uyandım. ☀️
+Altıncı hafta komşum "Ne yaptın, ışıl ışılsın!" dedi.
+Ve bir gece yorganı bu sefer Kemal kaldırdı… Bu kez saklanmadım. ❤️
+
 Bu dönem bitiş değil. Bu dönem senin dönemin. 💚
 
 🎁 Şimdi 3 alana 1 hediye → dengen.com.tr
-Takviye edici gıdadır, ilaç değildir.
+Takviye edici gıdadır, ilaç değildir. Kişisel deneyimdir, sonuçlar kişiden kişiye değişebilir.
+
+#menopoz #menopozdönemi #sıcakbasması #geceterlemesi #kadınsağlığı #45yaşüstü #50yaşüstü #kadınolmak #bitkisel #doğaldestek #hormoniçermez #dengen #buDönemSeninDönemin #kadınlarınsesi #evlilik #annelik #kendinesahipçık #öztakdir #keşfet #keşfetteyiz
 
 ## Versiyon B — Kısa
 "O koku aklımdan hiç çıkmıyordu…" 😔
