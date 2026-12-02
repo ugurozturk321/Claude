@@ -44,17 +44,50 @@
 
 Değişkenler: KİŞİ (eşin, kocan, kayınvaliden, annen, patronun) · KELİME (HEDİYE, BEN, İSTİYORUM)
 
-## Türkçe uyarlama fikirleri
+## Yılbaşı ürünü uyarlaması
 
-Genel e-ticaret için:
-- "Sakın eşine gösterme bunu… 😱" (hediye ürünleri)
-- "Kocanın bu videoyu görmemesi lazım… 🤫"
-- "Bunu kayınvalidenden saklıyorum… 🙈" (mutfak ve ev ürünleri)
+### Hook metinleri (ilk 3 sn, ekran yazısı)
+1. "Sakın sevgiline gösterme bunu… 😱🎄"
+2. "Erkekler, bu videoyu kız arkadaşınız görmeden kaydedin… 🤫🎁"
+3. "Kocam bu videoyu görürse yılbaşı hediyem belli olur… 🙈🎄"
+4. "Bu yılbaşı hediyesini kimseye söylemeyin… 🤐✨"
+5. "Kız arkadaşım bunu görünce ağladı… ama sen ona gösterme 😭🎁"
+6. "Yılbaşına 24 gün kaldı ve bunu ondan saklıyorum… 🎄"
 
-Dengen için (Meta'nın kişisel özellik kuralına dikkat: "menopozdasın" gibi doğrudan hitap kullanılmaz):
-- "Bu şişeyi kocamdan saklıyorum… 🤫" → yorgan kreatifiyle bağlanır; payoff olarak "o fark etti ama sebebini bilmiyor"
-- "Annene sakın gösterme… yoksa seninkini de alır 😅" → kızların annelerine hediye etmesi açısı (Anneler Günü için)
-- Tuhaf hareket önerisi: 3 bardak suyu üst üste dizip tek hamlede çevirmek, damlalığın ilk damlası, ya da yorganın havaya savrulması
+İpucu: En güçlü olanlar 1 ve 2. Yazı erkeğe hitap ediyor ama izleyen kadın videoyu eşine etiketleyerek gönderiyor.
+
+### Gözü durduran tuhaf hareketler (ilk 3 sn)
+- Hediye kutusu + tepsi + tabak yığınını tek hamlede ters çevirmek (orijinaldeki hareket)
+- Kutuyu havaya atıp tutmak; tutarken kamera sarsılıyor
+- Kutuyu kameraya doğru itip "kapatmak" (ekran kırmızıya dönüyor), sert kesme ile içeriye geçmek
+- Yılbaşı ağacının arkasından kutuyla aniden fırlamak
+- Kar topu atar gibi kutuyu kameraya fırlatmak
+
+### Çekim senaryosu (15 sn)
+
+| Zaman | Çekim | Ekran yazısı | Ses |
+|---|---|---|---|
+| 0–3 sn | Dışarıda ya da balkonda, ışıklar yanıyor. Kişi kameraya bakıp fısıldar gibi konuşuyor ve tuhaf hareketi yapıyor. | "Sakın sevgiline gösterme bunu… 😱🎄" | "Bunu kimseye söylemiyorum…" |
+| 3–4 sn | Sert kesme ile sıcak salona geçiş: ağaç, ışıklar, arka planda telefonuna bakan eş. | "Bu 24 günlük yılbaşı takvimi 😍" (ürünün adı) | Trend yılbaşı müziği |
+| 4–10 sn | POV yakın çekim: bir kapı/kutu açılıyor, içinden çıkanlar, kurulum ya da kullanım. | aynı | Açılış sesleri (ASMR) |
+| 10–12 sn | Bitmiş hali, elde ve ağacın önünde. | aynı | |
+| 12–15 sn | Birden fazla ürün ya da bitmiş set yan yana; eş arkada fark etmeden duruyor. | "Yorumlara HEDİYE yaz, linki atayım 🎁" | |
+
+### Bu kalıba uyan yılbaşı ürünleri
+- Advent takvimleri (çiçek blokları, takı, kozmetik, kahve, çikolata)
+- Yapı bloğu çiçek ya da buket setleri
+- Kişiye özel süs ve fotoğraflı kar küresi
+- Çift pijama takımı
+- Işıklı kutu ve projeksiyon lamba
+- Mini parfüm ya da bakım hediye seti
+
+### Yorum CTA'sı
+"HEDİYE", "BEN" ya da "LİNK" kelimelerinden biri. Yorum yazana ManyChat ile otomatik DM gönderilebilir. Ayrıca yorum sayısı, algoritma için güçlü bir sinyal.
+
+### Zamanlama
+- Asıl dönem: Kasım ortası ile 20 Aralık arası.
+- Advent takvimi gibi "1 Aralık'ta başlar" ürünlerde son tarih: 1 Aralık'tan önce.
+- Kargo süresine göre "Yılbaşından önce elinde" mesajını son hafta ekle.
 
 ## Etiketler
 `yasak-sır` `ters-psikoloji` `pattern-interrupt` `kutu-açılışı` `yorum-cta` `sezonluk` `hediye`
