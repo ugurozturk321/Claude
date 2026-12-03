@@ -7,7 +7,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 SRC, PA, PA0, PB, PB0, OUT = sys.argv[1:7]
 W, H = 720, 1280
-F = ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-Bold.otf', 27)
+F = ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-SemiBold.otf', 26)
 FK = ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-Medium.otf', 17)
 EMOJI = ImageFont.truetype('/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf', 109)
 
@@ -25,38 +25,35 @@ def emoji_img(ch, h):
     im = im.crop(im.getbbox())
     return im.resize((int(im.width * h / im.height), h), Image.LANCZOS)
 
-def kutu_alani(k, pay=10):
-    """Eski yazının silindiği tüm satırları kapsayan beyaz kutunun sınırları."""
-    xs = [x for x, y, w, h in SIL[k]]; ys = [y for x, y, w, h in SIL[k]]
-    x1 = [x + w for x, y, w, h in SIL[k]]; y1 = [y + h for x, y, w, h in SIL[k]]
-    return (min(xs) - pay, min(ys) - pay, max(x1) + pay, max(y1) + pay)
-
-def yazi(satirlar, ys, dosya, kutu=None, alt_not=True):
-    """Beyaz yuvarlak kutu üstünde siyah kalın yazı; kutu silinen alanı tamamen örter."""
+def yazi(satirlar, ys, dosya, alt_not=True):
+    """TikTok tarzı: her satırın arkasında ayrı, yazıya oturan beyaz yuvarlak kutu; siyah orta kalın yazı.
+    Satırlar eski yazıların genişliğine yakın dizildi, böylece kutular silinen alanı da örter."""
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     golge = Image.new('RGBA', (W, H), (0, 0, 0, 0)); gd = ImageDraw.Draw(golge)
-    if kutu:
-        gd.rounded_rectangle([kutu[0], kutu[1] + 3, kutu[2], kutu[3] + 3], 18, fill=(0, 0, 0, 60))
-        d.rounded_rectangle(kutu, 18, fill=(255, 255, 255, 255))
     for i, (metin, emo) in enumerate(satirlar):
-        tw = d.textlength(metin, font=F) + (34 if emo else 0)
-        x = (W - tw) / 2; y = ys[i] - 17
-        d.text((x, y), metin, font=F, fill=(18, 18, 22, 255))
+        tw = d.textlength(metin, font=F) + (32 if emo else 0)
+        bw = tw + 28; bx = (W - bw) / 2; cy = ys[i]
+        gd.rounded_rectangle([bx, cy - 19, bx + bw, cy + 23], 10, fill=(0, 0, 0, 45))
+        d.rounded_rectangle([bx, cy - 21, bx + bw, cy + 21], 10, fill=(255, 255, 255, 255))
+    for i, (metin, emo) in enumerate(satirlar):
+        tw = d.textlength(metin, font=F) + (32 if emo else 0)
+        x = (W - tw) / 2; cy = ys[i]
+        d.text((x, cy), metin, font=F, fill=(18, 18, 22, 255), anchor='lm')
         if emo:
-            e = emoji_img(emo, 28); im.alpha_composite(e, (int(x + tw - 30), int(y + 2)))
+            e = emoji_img(emo, 26); im.alpha_composite(e, (int(x + tw - 27), int(cy - 13)))
     if alt_not:
         t = 'Temsilidir · Takviye edici gıdadır, ilaç değildir.'
         tw = d.textlength(t, font=FK)
         gd.text(((W - tw) / 2 + 1, H - 64 + 1), t, font=FK, fill=(0, 0, 0, 160))
         d.text(((W - tw) / 2, H - 64), t, font=FK, fill=(255, 255, 255, 230))
-    out = golge.filter(ImageFilter.GaussianBlur(4)); out.alpha_composite(im); out.save(dosya)
+    out = golge.filter(ImageFilter.GaussianBlur(3)); out.alpha_composite(im); out.save(dosya)
 
 tmp = tempfile.mkdtemp()
 # Kitle: PMS (birinci tekil şahıs; izleyiciye kişisel özelliğiyle hitap yok)
-k1, k2, k4 = kutu_alani('s1'), kutu_alani('s2'), kutu_alani('s4')
-yazi([('POV: PMS haftamda o damlalar', None), ('konusunda herkes haklıymış', '😭'), ('(1. gün)', None)], [747, 780, 815], f'{tmp}/y1.png', k1)
-yazi([('(2. hafta)', None)], [810], f'{tmp}/y2.png', k2)
-yazi([('3 alana 1 hediye', None), ('fırsatı bitmeden kap', '⬇️')], [760, 802], f'{tmp}/y4.png', k4)
+# Satır merkezleri = eski satırların merkezleri
+yazi([('POV: PMS haftamda o damlalar', None), ('konusunda herkes haklıymış', '😭'), ('(1. gün)', None)], [744, 778, 816], f'{tmp}/y1.png')
+yazi([('(2. hafta)', None)], [810], f'{tmp}/y2.png')
+yazi([('3 alana 1 hediye', None), ('fırsatı kaçırmadan hemen sepete ekle', '⬇️')], [757, 803], f'{tmp}/y4.png')
 yazi([], [], f'{tmp}/y0.png')  # sadece alt not
 
 def delogo(k):
