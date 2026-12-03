@@ -71,7 +71,19 @@ for ad, kaynak, bas, sure in (('p3a', PA, PA0, CA - C2), ('p3b', PB, PB0, C3 - C
     run(['-ss', bas, '-t', f'{sure:.3f}', '-i', kaynak, '-i', f'{tmp}/y0.png', '-filter_complex', f'[0:v]scale={W}:{H}:flags=lanczos,setsar=1[a];[a][1:v]overlay', *v, f'{tmp}/{ad}.mp4'])
 run(['-ss', str(C3), '-to', str(END), '-i', SRC, '-i', f'{tmp}/y4.png', '-filter_complex', f'[0:v]{delogo("s4")}[a];[a][1:v]overlay', *v, f'{tmp}/p4.mp4'])
 open(f'{tmp}/l.txt', 'w').write(''.join(f"file '{tmp}/{p}.mp4'\n" for p in ('p1', 'p2', 'p3a', 'p3b', 'p4')))
-run(['-f', 'concat', '-safe', '0', '-i', f'{tmp}/l.txt', '-c', 'copy', f'{tmp}/sessiz.mp4'])
+run(['-f', 'concat', '-safe', '0', '-i', f'{tmp}/l.txt', '-c', 'copy', f'{tmp}/ham.mp4'])
+
+# Dengen logosu: üst orta, %30 görünürlük, hafif gölgeyle (açık ve koyu arka planda seçilsin)
+logo = Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'dengen_logo.png')).convert('RGBA')
+lw = 190; logo = logo.resize((lw, int(logo.height * lw / logo.width)), Image.LANCZOS)
+katman = Image.new('RGBA', (W, H), (0, 0, 0, 0)); lx, ly = (W - lw) // 2, 96
+golge = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+golge.paste(Image.new('RGBA', logo.size, (0, 0, 0, 255)), (lx + 2, ly + 2), logo)
+katman.alpha_composite(golge.filter(ImageFilter.GaussianBlur(3)))
+katman.alpha_composite(logo, (lx, ly))
+a = katman.split()[-1].point(lambda v: int(v * 0.30)); katman.putalpha(a)
+katman.save(f'{tmp}/logo.png')
+run(['-i', f'{tmp}/ham.mp4', '-i', f'{tmp}/logo.png', '-filter_complex', '[0:v][1:v]overlay', *v, f'{tmp}/sessiz.mp4'])
 # Orijinal ses (müzik) aynen korunur; süreler değişmediği için senkron kalır
 run(['-i', f'{tmp}/sessiz.mp4', '-i', SRC, '-map', '0:v', '-map', '1:a?', '-c:v', 'copy', '-c:a', 'aac', '-shortest', '-movflags', '+faststart', OUT])
 print('ok', OUT)
