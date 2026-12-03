@@ -12,7 +12,7 @@ FK = ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-Medium.otf', 17)
 EMOJI = ImageFont.truetype('/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf', 109)
 
 # Kesme zamanları (kaynak videodan ölçüldü)
-C1, C2, CA, C3, END = 3.767, 6.433, 7.467, 8.367, 11.2  # CA: ürün A → ürün B kesmesi
+C1, C2, CA, C3, END = 3.74, 6.40, 7.467, 8.367, 11.2  # CA: ürün A → ürün B kesmesi
 # Silinecek eski yazı alanları (x, y, w, h) — 720x1280
 # Satır satır, eski yazının tam kutusu + 4 px pay (kare analiziyle ölçüldü)
 SIL = {'s1': [(150, 728, 420, 33), (200, 762, 378, 32), (312, 801, 88, 31)],
