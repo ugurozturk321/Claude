@@ -21,16 +21,9 @@ FN = ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-Medium.otf', 16)
 FS = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf', 46)
 
 # ---------- plan değişimleri (çıkış zamanı → kaynak) ----------
-R = [
-    (89.54, 94.50, ('blender', 'S1', 0, 108)),
-    (94.50, 99.21, ('orig', [(47.33, 52.04)])),
-    (99.21, 106.25, ('orig', [(42.71, 47.33), (52.04, 54.46)])),
-    (108.71, 112.42, ('orig', [(57.67, 59.33), (39.62, 40.67), (55.5, 56.5)])),
-    (120.29, 124.79, ('blender', 'S3', 0, 108)),
-    (124.79, 127.79, ('blender', 'S4', 6, 78)),
+R = [   # yalnızca ürünün göründüğü planlar değişir; diğer bütün sahneler orijinal
     (129.46, 132.00, ('still', 'd57', 1)),
     (132.00, 134.79, ('still', 'd58', 1)),
-    (170.30, 175.40, ('blender', 'S2', 0, 108)),   # röntgen + solucan bölümü
     (177.50, 181.21, ('still', 'd81', 1)),          # poşetin çantadan çıktığı an dahil
     (182.79, 189.12, ('still', 'd83', 1)),
     (189.12, 190.79, ('still', 'kart', 1)),
