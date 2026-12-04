@@ -38,6 +38,18 @@ for a, b, s in R:
 segs.append((t, NF / FPS, ('orig', [(t, NF / FPS)])))
 
 # ---------- yardımcılar ----------
+def akis(t0, n):
+    """Orijinalden n kareyi tek tek okur (belleğe hepsini almaz)."""
+    pr = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-ss', f'{t0:.4f}', '-i', SRC, '-frames:v', str(n),
+                           '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'], stdout=subprocess.PIPE)
+    son = None; k = 0
+    while k < n:
+        buf = pr.stdout.read(W * H * 3)
+        if len(buf) < W * H * 3: break
+        son = np.frombuffer(buf, np.uint8).reshape(H, W, 3).copy(); k += 1; yield son
+    pr.stdout.close(); pr.wait()
+    while k < n: k += 1; yield son
+
 def oku(t0, n):
     raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-ss', f'{t0:.4f}', '-i', SRC, '-frames:v', str(n),
                           '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'], capture_output=True).stdout
@@ -168,13 +180,17 @@ for a, b, s in segs:
     n = fr(b) - fr(a)
     if n <= 0: continue
     if s[0] == 'orig':
-        kare = []
-        top = sum(fr(e) - fr(st) for st, e in s[1])
-        for st, e in s[1]: kare += list(oku(st, fr(e) - fr(st)))
-        kare = kare[:n] + [kare[-1]] * max(0, n - len(kare))
-        kare = [altyazi_sil(k.copy()) for k in kare]
-        if a < 137.7 and b > 134.7:
-            kare = [baslik_degistir(k) if 134.79 <= (gi + j) / FPS < 137.75 else k for j, k in enumerate(kare)]
+        def gen():
+            for st, e in s[1]:
+                yield from akis(st, fr(e) - fr(st))
+        def isle(g0=gi):
+            j = 0
+            for k in gen():
+                if j >= n: break
+                k = altyazi_sil(k)
+                if 134.79 <= (g0 + j) / FPS < 137.75: k = baslik_degistir(k)
+                j += 1; yield k
+        kare = isle()
     elif s[0] == 'blender': kare = blender(s[1], s[2], s[3], n)
     else: kare = kenburns(STILL[s[1]], n, s[2])
     for k in kare:
