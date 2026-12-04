@@ -1,44 +1,336 @@
-{"sesler": {"L": ["element","57c64066-2378-472a-9d00-1d04fb75ee6d"], "Z": ["element","041005ad-2ca0-4657-a7f6-c28bd1eff16e"], "S": ["preset","57ccb351-84d7-54ba-afd4-26b566ca6023"], "A": ["preset","3c2b83c0-2e0a-5ae8-998a-a5fe71b7eccd"], "G1": ["preset","1550321e-7f5b-526e-b001-02328b03e9bc"], "G2": ["preset","9d3128b8-dd25-5158-9bdb-2e69ac8998b9"], "Mu": ["preset","30fc8796-ceb6-4a66-b3a7-4a145ef7f346"], "D": ["preset","3c9d6053-6334-592c-8997-4e325286af3f"], "G3": ["preset","e2a2d2e6-9ed2-59cd-82af-feaa27f8a678"]},
+{
+"sesler": {
+"L": [
+"element",
+"57c64066-2378-472a-9d00-1d04fb75ee6d"
+],
+"Z": [
+"element",
+"041005ad-2ca0-4657-a7f6-c28bd1eff16e"
+],
+"S": [
+"preset",
+"57ccb351-84d7-54ba-afd4-26b566ca6023"
+],
+"A": [
+"preset",
+"3c2b83c0-2e0a-5ae8-998a-a5fe71b7eccd"
+],
+"G1": [
+"preset",
+"1550321e-7f5b-526e-b001-02328b03e9bc"
+],
+"G2": [
+"preset",
+"9d3128b8-dd25-5158-9bdb-2e69ac8998b9"
+],
+"Mu": [
+"preset",
+"30fc8796-ceb6-4a66-b3a7-4a145ef7f346"
+],
+"D": [
+"preset",
+"3c9d6053-6334-592c-8997-4e325286af3f"
+],
+"G3": [
+"preset",
+"e2a2d2e6-9ed2-59cd-82af-feaa27f8a678"
+]
+},
 "satirlar": [
-[1, 0.9, 5.9, "S", "Leyla, doğum yakındır artık, değil mi?"],
-[2, 5.9, 11.9, "L", "Bebek yok."],
-[3, 11.9, 14.9, "S", "Ay, ben de öyle sandım, çünkü…"],
-[4, 14.9, 16.9, "Mu", "Yeter Sevgi."],
-[5, 16.9, 18.9, "L", "Biraz hava almam lazım."],
-[6, 18.9, 25.7, "G1", "Sevgi'nin ona ne sorduğunu duydun mu?"],
-[7, 25.7, 28.7, "G2", "Masum bir hata ama. Yani elbise yüzünden."],
-[8, 28.7, 34.7, "L", "Elbise değil."],
-[9, 34.7, 39.7, "L", "Merhaba, bu hafta Doktor Aydın'dan randevu istiyorum. Bir şeyler yolunda değil, ne olduğunu bilmem lazım."],
-[10, 39.7, 47.1, "D", "Tahlilleriniz temiz Leyla Hanım. Her şey normal."],
-[11, 47.1, 52.1, "L", "Ama sürekli kilo alıyorum. Temiz besleniyorum, her gün yürüyorum. Hiçbir şey işe yaramıyor."],
-[12, 52.1, 55.1, "D", "Kırk yaşını geçtiniz, menopozdasınız. Tamamen normal."],
-[13, 55.1, 57.1, "L", "Normal gibi hissettirmiyor."],
-[14, 57.1, 59.1, "D", "Az yiyin, çok hareket edin."],
-[15, 64.5, 70.3, "Z", "Leyla? Aman Allahım! Kaç yıl oldu, on mu?"],
-[16, 70.3, 75.3, "L", "Zeynep, hiç değişmemişsin. Hatta daha iyisin. Nasıl?"],
-[17, 75.3, 77.3, "Z", "Gerçek cevabı mı istiyorsun?"],
-[18, 77.3, 79.3, "L", "Evet."],
-[19, 79.3, 85.3, "Z", "Ben de yıllarca aynı kilo döngüsündeydim, ta ki bunun hiç benim suçum olmadığını öğrenene kadar."],
-[20, 85.3, 86.3, "L", "Ne demek istiyorsun?"],
-[21, 86.3, 94.3, "Z", "Yemeğim, sporum, uykum, hepsi yerindeydi. Meğer sebep menopozmuş. Milyonlarca kadın bunu yaşıyor ve farkında bile değil."],
-[22, 94.3, 102.3, "Z", "Hormonlar değişince vücut suyu tutmaya başlıyor, ödem yapıyor. Gece terlemeleri, uykusuzluk, sinir… hepsi birbirini tetikliyor."],
-[23, 102.3, 112.3, "Z", "Vücut alarm veriyor, her kiloyu tutuyor ve ne kadar temiz yersen ye şişkin kalıyorsun. Doktorlar da yaşın gereği deyip geçiyor. Kimse üstünde durmuyor."],
-[24, 112.3, 114.3, "L", "Peki ne değişti?"],
-[25, 114.3, 120.3, "Z", "Hormonsuz, bitkisel bir damla. İçinde hayıt ve karayılan otu var, bir de magnezyum ve B6."],
-[26, 120.3, 128.3, "Z", "Hayıt ve karayılan dengeyi destekliyor. Sıcak basmalarım azaldı, ödemim ve şişkinliğim gitti, kendimi hafiflemiş hissettim."],
-[27, 128.3, 130.3, "L", "Bu kadar mı?"],
-[28, 130.3, 134.3, "Z", "Dengen diye bir marka. Sabah on beş, akşam on beş damla. Bu kadar."],
-[29, 140.5, 143.4, "G3", "Bu Murat'ın eşi mi?"],
-[30, 143.4, 145.4, "Mu", "Herkes kim olduğunu soruyor."],
-[31, 145.4, 147.4, "L", "Sorsunlar."],
-[32, 149.5, 153.8, "S", "Leyla, inanılmaz görünüyorsun, gerçekten."],
-[33, 153.8, 157.8, "L", "Teşekkür ederim Sevgi. Ve hayır, hâlâ hamile değilim."],
-[34, 160.5, 166.2, "A", "Leyla, kusura bakma, geçen yıl tanışmıştık. Harika görünüyorsun, ne oldu?"],
-[35, 166.2, 174.2, "L", "Anlatayım ama aramızda kalsın. Menopozmuş. Vücudum suyu tutuyordu, ödem yapıyordu, ne yapsam kilolar gitmiyordu."],
-[36, 174.2, 182.2, "L", "Bitkisel bir damla dengeledi. Hayıt ve karayılan otu, magnezyum ve B6. Dengen diye bir marka. Sabah on beş, akşam on beş damla, o kadar."],
-[37, 182.2, 185.2, "A", "Nereden alabilirim?"],
-[38, 185.2, 193.2, "L", "Şu an bir kampanya var. Üç alana bir hediye. dengen nokta com nokta te re'den hemen sipariş verebilirsin."],
-[39, 193.2, 196.2, "L", "Ama çok çabuk tükeniyor, fırsatı kaçırma."],
-[40, 196.2, 199.2, "A", "Teşekkür ederim. Bu akşam başlıyorum."],
-[41, 199.2, 201.2, "L", "Bir ay sonra bana teşekkür edersin."]
-]}
+[
+1,
+1.87,
+5.9,
+"S",
+"Leyla, doğum yakındır artık, değil mi?"
+],
+[
+2,
+8.3,
+11.9,
+"L",
+"Bebek yok."
+],
+[
+3,
+11.71,
+14.9,
+"S",
+"Ay, ben de öyle sandım, çünkü…"
+],
+[
+4,
+15.26,
+16.9,
+"Mu",
+"Yeter Sevgi."
+],
+[
+5,
+17.54,
+18.9,
+"L",
+"Biraz hava almam lazım."
+],
+[
+6,
+24.56,
+25.7,
+"G1",
+"Sevgi'nin ona ne sorduğunu duydun mu?"
+],
+[
+7,
+26.2,
+28.7,
+"G2",
+"Masum bir hata ama. Yani elbise yüzünden."
+],
+[
+8,
+29.1,
+34.7,
+"L",
+"Elbise değil."
+],
+[
+9,
+34.74,
+39.7,
+"L",
+"Merhaba, bu hafta Doktor Aydın'dan randevu istiyorum. Bir şeyler yolunda değil, ne olduğunu bilmem lazım."
+],
+[
+10,
+44.5,
+47.1,
+"D",
+"Tahlilleriniz temiz Leyla Hanım. Her şey normal."
+],
+[
+11,
+47.22,
+52.1,
+"L",
+"Ama sürekli kilo alıyorum. Temiz besleniyorum, her gün yürüyorum. Hiçbir şey işe yaramıyor."
+],
+[
+12,
+52.44,
+55.1,
+"D",
+"Kırk yaşını geçtiniz, menopozdasınız. Tamamen normal."
+],
+[
+13,
+56.21,
+57.1,
+"L",
+"Normal gibi hissettirmiyor."
+],
+[
+14,
+57.91,
+59.1,
+"D",
+"Az yiyin, çok hareket edin."
+],
+[
+15,
+65.81,
+70.3,
+"Z",
+"Leyla? Aman Allahım! Kaç yıl oldu, on mu?"
+],
+[
+16,
+70.54,
+75.3,
+"L",
+"Zeynep, hiç değişmemişsin. Hatta daha iyisin. Nasıl?"
+],
+[
+17,
+76.06,
+77.3,
+"Z",
+"Gerçek cevabı mı istiyorsun?"
+],
+[
+18,
+77.72,
+79.3,
+"L",
+"Evet."
+],
+[
+19,
+79.26,
+85.3,
+"Z",
+"Ben de yıllarca aynı kilo döngüsündeydim, ta ki bunun hiç benim suçum olmadığını öğrenene kadar."
+],
+[
+20,
+85.21,
+86.3,
+"L",
+"Ne demek istiyorsun?"
+],
+[
+21,
+86.51,
+94.3,
+"Z",
+"Yemeğim, sporum, uykum, hepsi yerindeydi. Meğer sebep menopozmuş. Milyonlarca kadın bunu yaşıyor ve farkında bile değil."
+],
+[
+22,
+94.61,
+102.3,
+"Z",
+"Hormonlar değişince vücut suyu tutuyor, ödem yapıyor. Gece terlemeleri, uykusuzluk, hepsi birbirini tetikliyor."
+],
+[
+23,
+99.5,
+112.3,
+"Z",
+"Vücut alarm veriyor, her kiloyu tutuyor ve ne kadar temiz yersen ye şişkin kalıyorsun. Doktorlar da yaşın gereği deyip geçiyor. Kimse üstünde durmuyor."
+],
+[
+24,
+112.8,
+114.3,
+"L",
+"Peki ne değişti?"
+],
+[
+25,
+114.66,
+120.3,
+"Z",
+"Hormonsuz, bitkisel bir damla. İçinde hayıt ve karayılan otu var, bir de magnezyum ve B6."
+],
+[
+26,
+120.74,
+128.3,
+"Z",
+"Hayıt ve karayılan dengeyi destekliyor. Sıcak basmalarım azaldı, ödemim ve şişkinliğim gitti, kendimi hafiflemiş hissettim."
+],
+[
+27,
+128.39,
+130.3,
+"L",
+"Bu kadar mı?"
+],
+[
+28,
+129.13,
+134.3,
+"Z",
+"Dengen diye bir marka. Sabah on beş, akşam on beş damla. Bu kadar."
+],
+[
+29,
+141.18,
+143.4,
+"G3",
+"Bu Murat'ın eşi mi?"
+],
+[
+30,
+143.34,
+145.4,
+"Mu",
+"Herkes kim olduğunu soruyor."
+],
+[
+31,
+146.28,
+147.4,
+"L",
+"Sorsunlar."
+],
+[
+32,
+151.03,
+153.8,
+"S",
+"Leyla, inanılmaz görünüyorsun, gerçekten."
+],
+[
+33,
+154.37,
+157.8,
+"L",
+"Teşekkür ederim Sevgi. Ve hayır, hâlâ hamile değilim."
+],
+[
+34,
+162.46,
+166.2,
+"A",
+"Leyla, geçen yıl tanışmıştık. Harika görünüyorsun, ne oldu?"
+],
+[
+35,
+166.7,
+174.2,
+"L",
+"Anlatayım ama aramızda kalsın. Menopozmuş. Vücudum suyu tutuyordu, ödem yapıyordu, ne yapsam kilolar gitmiyordu."
+],
+[
+36,
+174.46,
+182.2,
+"L",
+"Bitkisel bir damla dengeledi. Hayıt, karayılan, magnezyum ve B6. Adı Dengen. Sabah on beş, akşam on beş damla."
+],
+[
+37,
+181.62,
+185.2,
+"A",
+"Nereden alabilirim?"
+],
+[
+42,
+183.2,
+185.68,
+"L",
+"Sana linki göndereyim."
+],
+[
+38,
+185.68,
+193.2,
+"L",
+"Şu an bir kampanya var. Üç alana bir hediye. dengen nokta com nokta te re'den hemen sipariş verebilirsin."
+],
+[
+39,
+193.11,
+196.2,
+"L",
+"Ama çok çabuk tükeniyor, fırsatı kaçırma."
+],
+[
+40,
+196.43,
+199.2,
+"A",
+"Teşekkür ederim. Bu akşam başlıyorum."
+],
+[
+41,
+199.17,
+201.2,
+"L",
+"Bir ay sonra bana teşekkür edersin."
+]
+]
+}
